@@ -1,0 +1,117 @@
+// mayos.dev: switch tabs without reloading, and search the blog.
+// Without JavaScript every link still works as a normal page.
+
+// --- Tabs -------------------------------------------------------------------
+// Each page holds every tab as a panel: <section data-panel="/projects/">.
+// Clicking a link to one of those addresses shows that panel in place and
+// updates the address bar, so Back and Forward still work.
+(() => {
+  const panels = new Map([...document.querySelectorAll('[data-panel]')].map(panel => [panel.dataset.panel, panel]));
+  const nav = document.querySelector('.tabs');
+  const tabLinks = [...nav.querySelectorAll('a')];
+  const shown = [...panels.values()].find(panel => !panel.hidden);
+  if (shown && !panels.has(location.pathname)) panels.set(location.pathname, shown); // e.g. the 404 page
+
+  const show = path => {
+    const panel = panels.get(path);
+    if (!panel) return false;
+    for (const other of panels.values()) other.hidden = other !== panel;
+    for (const link of tabLinks) {
+      const target = new URL(link.href).pathname;
+      if (target === path) link.setAttribute('aria-current', 'page');
+      else if (panel.dataset.section && panels.get(target)?.classList.contains(`panel-${panel.dataset.section}`)) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    }
+    document.title = panel.dataset.title;
+    return true;
+  };
+
+  document.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest('a[href]');
+    if (!link || link.target || link.hasAttribute('download')) return;
+    const url = new URL(link.href);
+    if (url.origin !== location.origin || url.hash || !panels.has(url.pathname)) return;
+    event.preventDefault();
+    if (url.href !== location.href) history.pushState(null, '', url);
+    show(url.pathname);
+    if (nav.getBoundingClientRect().top < 0) window.scrollTo(0, 0);
+  });
+
+  addEventListener('popstate', () => {
+    if (!show(location.pathname)) location.reload();
+  });
+})();
+
+// --- Blog search and topics ---------------------------------------------------
+// Titles, descriptions and topics are searchable at once; the full text of every
+// post loads from /blog/search.json the first time someone uses the search box.
+(() => {
+  const box = document.querySelector('[data-search]');
+  if (!box) return;
+  const input = box.querySelector('input');
+  const status = box.querySelector('#search-status');
+  const empty = document.querySelector('#no-results');
+  const posts = [...document.querySelectorAll('#post-list [data-post]')];
+  const topicLinks = [...document.querySelectorAll('.topics a')];
+  const normalize = value => value.normalize('NFKD').replace(/\p{M}/gu, '').toLocaleLowerCase();
+  const text = new Map(posts.map(post => [post, normalize(post.dataset.search)]));
+  let topic = '';
+  let loading;
+
+  const loadFullText = () => {
+    loading ??= fetch('/blog/search.json')
+      .then(response => response.json())
+      .then(entries => {
+        for (const entry of entries) {
+          const post = posts.find(item => item.dataset.url === entry.url);
+          if (post) text.set(post, normalize(entry.text));
+        }
+        filter();
+      })
+      .catch(() => {});
+  };
+
+  const filter = () => {
+    const terms = normalize(input.value).trim().split(/\s+/).filter(Boolean);
+    let count = 0;
+    for (const post of posts) {
+      const matches = (!topic || post.dataset.topics.split(' ').includes(topic)) && terms.every(term => text.get(post).includes(term));
+      post.hidden = !matches;
+      if (matches) count++;
+    }
+    for (const link of topicLinks) {
+      if (link.dataset.topic === topic) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    }
+    empty.hidden = count !== 0;
+    status.textContent = terms.length || topic ? `${count} ${count === 1 ? 'note' : 'notes'} found` : '';
+    if (location.pathname === '/blog/') {
+      const url = new URL(location.href);
+      for (const [key, value] of [['q', input.value.trim()], ['topic', topic]]) {
+        if (value) url.searchParams.set(key, value);
+        else url.searchParams.delete(key);
+      }
+      if (url.href !== location.href) history.replaceState(null, '', url);
+    }
+  };
+
+  // Topic links in the blog tab filter the list in place instead of opening the topic page.
+  for (const link of document.querySelectorAll('.panel-blog a[data-topic]')) {
+    link.addEventListener('click', event => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      topic = link.dataset.topic;
+      filter();
+    });
+  }
+
+  const params = new URLSearchParams(location.pathname === '/blog/' ? location.search : '');
+  input.value = params.get('q') || '';
+  topic = topicLinks.some(link => link.dataset.topic === params.get('topic')) ? params.get('topic') : '';
+  input.addEventListener('focus', loadFullText, {once: true});
+  input.addEventListener('input', () => { loadFullText(); filter(); });
+  box.hidden = false;
+  if (input.value) loadFullText();
+  filter();
+})();

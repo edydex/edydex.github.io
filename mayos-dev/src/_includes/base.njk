@@ -1,35 +1,55 @@
+{#-
+  Every page carries all four tabs (from site.tabs in _data/site.json).
+  The server shows the right one; assets/site.js then switches tabs without
+  reloading the page. Posts, topic pages and the 404 page add one more panel
+  with their own content.
+-#}
+{%- set current = tab or section -%}
+{%- set pageTitle = (title + ' · ' + site.name) if title else site.name -%}
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <title>{% if title %}{{ title | escape }} · {% endif %}{{ site.name }}</title>
-  <meta name="description" content="{{ description or site.description | escape }}">
+  <title>{{ pageTitle }}</title>
+  <meta name="description" content="{{ description or site.description }}">
   <link rel="canonical" href="{{ page.url | absolute }}">
   <link rel="icon" type="image/jpeg" href="{{ '/assets/favicon.jpg' | assetUrl }}">
   <link rel="stylesheet" href="{{ '/assets/site.css' | assetUrl }}">
   <link rel="alternate" type="application/rss+xml" title="Oles Maiovskyi — Blog" href="/feed.xml">
   <meta property="og:type" content="{% if post %}article{% else %}website{% endif %}">
-  <meta property="og:title" content="{{ title or site.name | escape }}">
-  <meta property="og:description" content="{{ description or site.description | escape }}">
+  <meta property="og:title" content="{{ title or site.name }}">
+  <meta property="og:description" content="{{ description or site.description }}">
   <meta property="og:url" content="{{ page.url | absolute }}">
-  {% if post %}<meta property="article:published_time" content="{{ date | isoDate }}">{% endif %}
-  {% if searchable %}<script src="{{ '/assets/search.js' | assetUrl }}" defer></script>{% endif %}
+  {%- if post %}
+  <meta property="article:published_time" content="{{ date | isoDate }}">
+  {%- endif %}
+  <script src="{{ '/assets/site.js' | assetUrl }}" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="site-shell">
-    <header class="site-header">
+  <div class="container">
+    <header>
       <a class="site-name" href="/">Oles Maiovskyi</a>
-      <nav aria-label="Main navigation">
-        <a href="/projects/"{% if section == 'projects' %} aria-current="page"{% endif %}>Projects</a>
-        <a href="/"{% if section == 'about' %} aria-current="page"{% endif %}>About Me</a>
-        <a href="/blog/"{% if section == 'blog' %} aria-current="{% if post %}true{% else %}page{% endif %}"{% endif %}>Blog</a>
+      <nav class="tabs" aria-label="Main">
+        {%- for t in site.tabs %}
+        <a href="{{ t.url }}"{% if current == t.id %} aria-current="{{ 'page' if tab else 'true' }}"{% endif %}>{{ t.label }}</a>
+        {%- endfor %}
       </nav>
     </header>
-    <main id="main" class="{% if post %}article-main{% endif %}" tabindex="-1">{{ content | safe }}</main>
-    <footer class="site-footer"><div class="footer-contact" id="contact-title"><div><p class="eyebrow">REACH ME</p><a class="email" href="mailto:{{ site.email }}">{{ site.email }}</a></div><div class="socials"><a href="{{ site.github }}">GitHub ↗</a><a href="{{ site.linkedin }}">LinkedIn ↗</a><a href="{{ site.instagram }}">Instagram ↗</a></div></div><div class="footer-bottom"><span>Oles Maiovskyi · 2026</span><a href="/feed.xml">RSS</a></div></footer>
+    <main id="main" tabindex="-1">
+      {%- for t in site.tabs %}
+      <section class="panel panel-{{ t.id }}" data-panel="{{ t.url }}" data-title="{{ (t.label + ' · ' + site.name) if t.id != 'about' else site.name }}"{% if tab != t.id %} hidden{% endif %}>
+        {% include "tabs/" + t.id + ".njk" %}
+      </section>
+      {%- endfor %}
+      {%- if not tab %}
+      <div class="panel" data-panel="{{ page.url }}" data-section="{{ section }}" data-title="{{ pageTitle }}">
+        {{ content | safe }}
+      </div>
+      {%- endif %}
+    </main>
   </div>
 </body>
 </html>

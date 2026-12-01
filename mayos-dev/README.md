@@ -2,7 +2,9 @@
 
 Oles Maiovskyi's personal website and blog. Built with Eleventy 3.1.7.
 
-The design retains mayo.onl's monospace identity, original favicon, monochrome dark palette, and three-part navigation. A site-wide Reach Me footer includes the existing public email and social links. Projects retain the original vertical rules and SVG artwork, with MailReview and three church tools added. Monochrome artwork uses explicit white paint for the dark portfolio. Blog has generated tag pages, RSS, and a small browser-side search script inspired by CampGamesDB's DOM filtering. Everything can be read and navigated without JavaScript; search is an enhancement. Styles, scripts, the favicon, and project artwork use content-hashed URL versions so a new deployment does not keep showing cached assets. No analytics, external fonts, or client framework.
+The design follows the original mayo.onl: dark background (#1b1a19), monospace text in white, tabs with a thin rule on their left, and a thin vertical rule beside each project and post. Tabs are Projects, About Me, Blog and Reach Me (with mayo.onl's GitHub, LinkedIn and Instagram icons).
+
+Every page carries all four tabs. Each tab still has its own address (`/projects/`, `/`, `/blog/`, `/reach-me/`), and the server opens the right one, so the site works without JavaScript. With JavaScript, `assets/site.js` switches tabs in place without reloading, keeps Back and Forward working, and runs the blog search and topic filter. No analytics, external fonts, transitions or client framework. Styles, scripts, the favicon and icons use content-hashed URL versions so a new deployment does not keep showing cached assets.
 
 ## Edit and build
 
@@ -17,15 +19,29 @@ npm run dev
 
 Development preview: http://localhost:8086. Build output: `_site/`.
 
-- `src/index.njk`: About Me. Contact details live in `src/_includes/base.njk` and `src/_data/site.json`.
-- `src/_data/projects.json`: projects.
-- `src/blog/`: blog posts. Copy an existing post, set title, description, date, topics and permalink.
-- `src/_includes/`: layouts and shared lists.
-- `src/assets/site.css`: design.
-- `src/assets/search.js`: literal, accent-insensitive full-text search of rendered posts, with no external service.
-- `src/evidence/`: the public supporting edition of the first experiment, copied unchanged during builds.
+- `src/_includes/tabs/`: what each tab shows: `about.njk`, `projects.njk`, `blog.njk`, `reach-me.njk`. Tab names and addresses are in `src/_data/site.json`.
+- `src/_data/projects.json`: projects. Icons live in `src/assets/project-icons/`.
+- `src/_data/site.json`: email and social links.
+- `src/blog/`: blog posts. To add one, create `src/blog/<address>.md` with this at the top, then write Markdown below it:
 
-The first post's charts and benchmark evidence are frozen supporting artifacts. The public edition preserves all scored prompts/answers and grading details but omits unrelated internal application records. `publication.json` describes the omissions and the original archive's hash. Updating an article does not rerun models.
+  ```
+  ---
+  title: Post title
+  description: One or two sentences for the blog list.
+  date: 2026-12-01
+  topics: [Bible, Heritage]
+  ---
+  ```
+
+  The post appears at `/blog/<address>/`. Layout, reading time and the blog list are automatic. `kicker:` adds a small line above the title. See `why-bibles-differ.md` for tables, licence labels and "not confirmed" marks.
+- `src/_includes/`: the page frame (`base.njk`), post layout (`post.njk`) and post list.
+- `src/assets/site.css`: all styling, with the colours at the top.
+- `src/assets/site.js`: tab switching and the blog search (full text loads from `/blog/search.json` on first use).
+- `src/evidence/`: the public supporting edition of the benchmark post, copied unchanged during builds.
+
+`npm run check` checks every local link, that every page carries all four tabs with exactly one showing, and the house rules for the Bible sources post (BC/AD dates; no Khomenko, Turkoniak or Open Word Bible). It also prints how many "not confirmed" marks remain; remove one only when a primary source confirms it.
+
+The benchmark post's charts and benchmark evidence are frozen supporting artifacts. The public edition preserves all scored prompts/answers and grading details but omits unrelated internal application records. `publication.json` describes the omissions and the original archive's hash. Updating an article does not rerun models.
 
 `import-benchmark.py` is the one-time import from the original benchmark workspace; normal site builds do not require that workspace. To deliberately reimport revised benchmark artifacts:
 

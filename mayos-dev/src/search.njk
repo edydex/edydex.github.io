@@ -1,0 +1,8 @@
+---
+permalink: /blog/search.json
+eleventyExcludeFromCollections: true
+---
+[{%- for entry in collections.posts %}
+{%- set text = entry.data.title + ' ' + entry.data.description + ' ' + (entry.data.topics | join(' ')) + ' ' + (entry.templateContent | searchText) %}
+{{- {url: entry.url, text: text} | json | safe }}{% if not loop.last %},{% endif %}
+{%- endfor %}]

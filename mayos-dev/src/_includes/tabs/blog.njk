@@ -1,0 +1,18 @@
+{#- The blog tab: search (needs JavaScript), topics and every post. -#}
+<div class="search" data-search hidden>
+  <label for="post-search">Search notes</label>
+  <input id="post-search" type="search" autocomplete="off" aria-controls="post-list" aria-describedby="search-status">
+  <p id="search-status" class="search-status" role="status" aria-live="polite"></p>
+</div>
+<p class="topics" aria-label="Topics">
+  <a href="/blog/" data-topic="" aria-current="true">All notes</a>
+  {%- for topic in collections.topics %}
+  <a href="/blog/tags/{{ topic | slugify }}/" data-topic="{{ topic | slugify }}">{{ topic }}</a>
+  {%- endfor %}
+</p>
+<div id="post-list">
+  {%- set listTopic = false %}
+  {%- include "post-list.njk" %}
+</div>
+<p id="no-results" class="empty" hidden>No matching notes.</p>
+<p class="feed-link"><a href="/feed.xml">RSS feed</a></p>
