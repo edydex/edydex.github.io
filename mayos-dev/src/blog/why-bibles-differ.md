@@ -13,6 +13,9 @@ topics: [Bible, Heritage]
   - <span class="unconf">not confirmed</span> marks a fact that still needs a primary source.
     Remove a mark only once a primary source confirms it.
   - Hebrew goes in <span class="he">…</span>, Greek in <span class="gr">…</span>.
+  - Verse links: {% bible "Mark 16:9–20" %} opens it on BibleGateway, KJV beside NRSVUE.
+    {% bible "17:21", "Matthew 17:20-21" %} shows "17:21" but opens Matthew 17:20–21.
+  - Hover notes: {% tip "words in the text" %}the note{% endtip %}. Keep the note on one line.
   - Dates use BC and AD.
   - Run "npm run check" before publishing: it guards these rules.
 -#}
@@ -31,17 +34,18 @@ Verse numbers shift as well. The Hebrew and the Russian Synodal count a psalm's 
 
 ### Where do the "extra" New Testament verses in the KJV and Synodal come from?
 
-They translate the **Textus Receptus**, Greek editions printed from 1516 on from a few late manuscripts. Modern critical editions weigh much older manuscripts and leave out, or bracket, about 16 verses found only in the later ones: Matthew 17:21, 18:11, 23:14; Mark 7:16, 9:44, 9:46, 11:26, 15:28; Luke 17:36, 23:17; John 5:4; Acts 8:37, 15:34, 24:7, 28:29; Romans 16:24. They also drop the "heavenly witnesses" wording in 1 John 5:7–8. Mark 16:9–20 and John 7:53–8:11 stay in most modern Bibles, marked as missing from the oldest manuscripts.
+They translate the **Textus Receptus**, Greek editions printed from 1516 on from a few late manuscripts. Modern critical editions weigh much older manuscripts and leave out, or bracket, {% tip "about 16 verses found only in the later ones" %}Matthew {% bible "17:21", "Matthew 17:20-21" %}, {% bible "18:11", "Matthew 18:10-11" %}, {% bible "23:14", "Matthew 23:13-14" %}; Mark {% bible "7:16", "Mark 7:15-16" %}, {% bible "9:44", "Mark 9:43-44" %}, {% bible "9:46", "Mark 9:45-46" %}, {% bible "11:26", "Mark 11:25-26" %}, {% bible "15:28", "Mark 15:27-28" %}; Luke {% bible "17:36", "Luke 17:35-36" %}, {% bible "23:17", "Luke 23:16-17" %}; John {% bible "5:4", "John 5:3-4" %}; Acts {% bible "8:37", "Acts 8:36-37" %}, {% bible "15:34", "Acts 15:33-34" %}, {% bible "24:7", "Acts 24:6-8" %}, {% bible "28:29", "Acts 28:28-29" %}; Romans {% bible "16:24", "Romans 16:23-24" %}. Each link shows the KJV beside the NRSVUE.{% endtip %}. They also drop the "heavenly witnesses" wording in {% bible "1 John 5:7–8" %}. {% bible "Mark 16:9–20" %} and {% bible "John 7:53–8:11" %} stay in most modern Bibles, marked as missing from the oldest manuscripts.
 
 ### And in the Old Testament?
 
-Here it is mostly the other way round. The KJV and Synodal Old Testaments translate the **Masoretic** Hebrew text, as most Bibles do. Modern translations sometimes add a line the KJV lacks, taken from a Dead Sea Scroll or the Septuagint: the "nun" line in Psalm 145:13, longer wording in Deuteronomy 32:43, a whole paragraph in 1 Samuel 10:27 (NRSVUE). The Synodal Bible also adds Septuagint and Church Slavonic wording in square brackets, and includes the books it calls non-canonical, such as Tobit and Judith.
+Here it is mostly the other way round. The KJV and Synodal Old Testaments translate the **Masoretic** Hebrew text, as most Bibles do. Modern translations sometimes add a line the KJV lacks, taken from a Dead Sea Scroll or the Septuagint: the {% tip '"nun" line in Psalm 145:13' %}Psalm 145 is an alphabet poem: each verse starts with the next letter of the Hebrew alphabet, but the Hebrew text has no verse for the letter nun. A Qumran scroll (11QPsᵃ), the Greek and the Syriac have one, and the BSB prints it: "The LORD is faithful in all His words and kind in all His actions." {% bible "Psalm 145:13" %}{% endtip %}, {% tip "longer wording in Deuteronomy 32:43" %}The Hebrew begins "Rejoice, O ye nations, with his people" (KJV). A Qumran scroll (4QDeutq) and the Greek call on the heavens instead and add lines, one calling on all the gods to worship him. Hebrews 1:6 quotes the Greek form: "Let all God's angels worship Him" (BSB). {% bible "Deuteronomy 32:43" %}{% endtip %}, {% tip "a whole paragraph in 1 Samuel 10:27 (NRSVUE)" %}A Qumran scroll (4QSamᵃ) ends the chapter with a paragraph the Hebrew lacks: Nahash, king of the Ammonites, had been cruelly oppressing the tribes of Gad and Reuben, gouging out every man's right eye, and 7,000 men had escaped to Jabesh-gilead. The scroll and the Greek then open chapter 11 with "about a month later". {% bible "1 Samuel 10:27–11:1" %}{% endtip %}. The Synodal Bible also adds Septuagint and Church Slavonic wording in square brackets, such as «[пойдём в поле]», "let us go out to the field", in [Genesis 4:8](https://bible.by/syn/1/4/).
 
-There is no merged "critical" Hebrew text. Scholarly editions such as BHS print one manuscript, the Leningrad Codex, with notes on the other witnesses, and translators decide case by case. The Westminster Leningrad Codex (WLC) is a digital edition of that manuscript.
+There is no merged "critical" Hebrew text. Scholarly editions such as [BHS](https://en.wikipedia.org/wiki/Biblia_Hebraica_Stuttgartensia) print one manuscript, the [Leningrad Codex](https://en.wikipedia.org/wiki/Leningrad_Codex), with notes on the other witnesses, and translators decide case by case. The [Westminster Leningrad Codex](https://en.wikipedia.org/wiki/Westminster_Leningrad_Codex) (WLC) is a digital edition of that manuscript; the [UXLC](https://tanach.us/) continues it, corrected twice a year against the manuscript.
 
 ### How much do these differences matter?
+{# Update the survey figures below when the survey is finished: heritage_study_bible-hebrew, docs/hebrew-variants/PROPOSAL.md. #}
 
-Mostly very little. Most differences are spelling, word order, or a single word. The Dead Sea Scrolls are about a thousand years older than the Leningrad Codex, yet the Great Isaiah Scroll largely agrees with it, which shows how carefully the text was copied. A few differences do affect meaning, such as who divides the nations in Deuteronomy 32:8, and a modern Bible shows them in its footnotes. In 40 random chapters we surveyed, at least one of five major translations printed a non-Masoretic reading in about 32 verses, and most of the five rarely agree on one.
+Mostly very little. Most differences are spelling, word order, or a single word. The Dead Sea Scrolls are about a thousand years older than the Leningrad Codex, yet the Great Isaiah Scroll largely agrees with it, which shows how carefully the text was copied. A few differences do affect meaning, such as who divides the nations in Deuteronomy 32:8, and a modern Bible shows them in its footnotes. In 40 random chapters we surveyed, at least one of {% tip "five major translations" %}ESV, NIV, NRSVUE, CSB and NET, read on BibleGateway.{% endtip %} printed a non-Masoretic reading in about 32 verses, and usually only one or two of the five did.
 
 ## The sources, explained
 
@@ -109,15 +113,15 @@ Examples checked in the scroll and Samaritan transcriptions. The last column cou
 
 | Verse | Hebrew (Masoretic) | Other witness | Who prints the other reading |
 |---|---|---|---|
-| Genesis 4:8 | Cain spoke to Abel (his words are missing) | Samaritan, Greek: "Let us go out to the field". The scroll 4QGenᵇ agrees with the Hebrew | NIV, NRSVUE, CSB, NET |
-| Exodus 1:5 | 70 persons | 4QExodᵇ <span class="he">חמש ושבעים</span>, Greek: 75 (as Acts 7:14 says) | None of the five |
-| Deuteronomy 32:8 | sons of Israel | 4QDeutʲ <span class="he">בני אלוהים</span> "sons of God"; Greek "angels of God" | ESV, NRSVUE, NET |
-| Deuteronomy 32:43 | a shorter poem | 4QDeutq and Greek add lines ("let all the gods bow down", quoted in Hebrews 1:6) | ESV, NRSVUE |
-| 1 Samuel 10:27 | no Nahash paragraph | 4QSamᵃ: a paragraph on Nahash gouging out right eyes | NRSVUE |
-| 1 Samuel 17:4 | Goliath six cubits tall | 4QSamᵃ <span class="he">ארבע</span>, Greek: four cubits | NRSVUE, NET |
-| Psalm 22:16 | "like a lion" <span class="he">כארי</span> | Naḥal Ḥever scroll <span class="he">כארו</span>; Greek <span class="gr">ὤρυξαν</span> "they dug" | ESV, NIV, CSB ("pierced") |
-| Psalm 145:13 | no line for the letter nun | 11QPsᵃ <span class="he">נאמן אלוהים בדבריו</span> and Greek supply it | ESV, NIV, NRSVUE, CSB |
-| Isaiah 53:11 | "he shall see" | 1QIsaᵃ, 1QIsaᵇ, 4QIsaᵈ and Greek: "he shall see light" | NIV, CSB |
+| {% bible "Genesis 4:8" %} | Cain spoke to Abel (his words are missing) | Samaritan, Greek: "Let us go out to the field". The scroll 4QGenᵇ agrees with the Hebrew | NIV, NRSVUE, CSB, NET |
+| {% bible "Exodus 1:5" %} | 70 persons | 4QExodᵇ <span class="he">חמש ושבעים</span>, Greek: 75 (as Acts 7:14 says) | None of the five |
+| {% bible "Deuteronomy 32:8" %} | sons of Israel | 4QDeutʲ <span class="he">בני אלוהים</span> "sons of God"; Greek "angels of God" | ESV, NRSVUE, NET |
+| {% bible "Deuteronomy 32:43" %} | a shorter poem | 4QDeutq and Greek add lines ("let all the gods bow down", quoted in Hebrews 1:6) | ESV, NRSVUE |
+| {% bible "1 Samuel 10:27" %} | no Nahash paragraph | 4QSamᵃ: a paragraph on Nahash gouging out right eyes | NRSVUE |
+| {% bible "1 Samuel 17:4" %} | Goliath six cubits tall | 4QSamᵃ <span class="he">ארבע</span>, Greek: four cubits | NRSVUE, NET |
+| {% bible "Psalm 22:16" %} | "like a lion" <span class="he">כארי</span> | Naḥal Ḥever scroll <span class="he">כארו</span>; Greek <span class="gr">ὤρυξαν</span> "they dug" | ESV, NIV, CSB ("pierced") |
+| {% bible "Psalm 145:13" %} | no line for the letter nun | 11QPsᵃ <span class="he">נאמן אלוהים בדבריו</span> and Greek supply it | ESV, NIV, NRSVUE, CSB |
+| {% bible "Isaiah 53:11" %} | "he shall see" | 1QIsaᵃ, 1QIsaᵇ, 4QIsaᵈ and Greek: "he shall see light" | NIV, CSB |
 
 <p class="note">Heritage is reviewing every Old Testament place where one of these translations prints another witness's reading, roughly 700 verses, and will show them beside the Hebrew.</p>
 

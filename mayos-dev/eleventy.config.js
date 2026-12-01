@@ -21,6 +21,18 @@ export default function (config) {
   config.addFilter('readingTime', html => `${Math.max(1, Math.round(stripTags(html).split(' ').length / 200))} min read`);
   config.addFilter('absolute', path => new URL(path,'https://mayos.dev').href);
   config.addFilter('json', data => JSON.stringify(data));
+
+  // Posts: {% bible "Mark 16:9–20" %} links a reference to BibleGateway, KJV beside NRSVUE.
+  // A second argument changes what is opened: {% bible "17:21", "Matthew 17:20-21" %}.
+  const escapeHtml = text => String(text).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  config.addShortcode('bible', (label, passage = label) =>
+    `<a href="https://www.biblegateway.com/passage/?search=${encodeURIComponent(passage.replace(/–/g,'-'))}&amp;version=KJV;NRSVUE">${escapeHtml(label)}</a>`);
+  // Posts: {% tip "words in the text" %}note shown on hover, kept open on click{% endtip %}
+  let tips = 0;
+  config.addPairedShortcode('tip', (note, label) => {
+    const id = `tip-${++tips}`;
+    return `<span class="tip"><span class="tip-term" role="button" tabindex="0" aria-expanded="false" aria-controls="${id}">${escapeHtml(label)}</span><span class="tip-box" id="${id}" role="note">${note.trim()}</span></span>`;
+  });
   config.addCollection('posts', api => api.getFilteredByTag('post').sort((a,b)=>b.date-a.date));
   config.addCollection('topics', api => [...new Set(api.getFilteredByTag('post').flatMap(post=>post.data.topics||[]))].sort((a,b)=>a.localeCompare(b,'en',{sensitivity:'base'})));
   return {dir:{input:'src',includes:'_includes',data:'_data',output:'_site'},markdownTemplateEngine:'njk',htmlTemplateEngine:'njk'};

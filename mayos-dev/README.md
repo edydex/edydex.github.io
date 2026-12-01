@@ -33,7 +33,7 @@ Development preview: http://localhost:8086. Build output: `_site/`.
   ---
   ```
 
-  The post appears at `/blog/<address>/`. Layout, reading time and the blog list are automatic. `kicker:` adds a small line above the title. See `why-bibles-differ.md` for tables, licence labels and "not confirmed" marks.
+  The post appears at `/blog/<address>/`. Layout, reading time and the blog list are automatic. `kicker:` adds a small line above the title. In posts, `{% bible "Mark 16:9–20" %}` links a verse to BibleGateway (KJV beside NRSVUE) and `{% tip "words" %}note{% endtip %}` adds a note that shows on hover and stays open on click or tap. See `why-bibles-differ.md` for these, tables, licence labels and "not confirmed" marks.
 - `src/_includes/`: the page frame (`base.njk`), post layout (`post.njk`) and post list.
 - `src/assets/site.css`: all styling, with the colours at the top.
 - `src/assets/site.js`: tab switching and the blog search (full text loads from `/blog/search.json` on first use).

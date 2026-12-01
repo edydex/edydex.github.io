@@ -115,3 +115,38 @@
   if (input.value) loadFullText();
   filter();
 })();
+
+// --- Notes in posts -----------------------------------------------------------
+// Hovering shows a note (CSS); a click or tap keeps it open until you click
+// elsewhere or press Escape.
+(() => {
+  const tips = [...document.querySelectorAll('.tip')];
+  if (!tips.length) return;
+  const setOpen = (tip, open) => {
+    tip.classList.toggle('open', open);
+    tip.querySelector('.tip-term').setAttribute('aria-expanded', String(open));
+  };
+  for (const tip of tips) {
+    const term = tip.querySelector('.tip-term');
+    term.addEventListener('click', () => {
+      const open = !tip.classList.contains('open');
+      for (const other of tips) if (other !== tip) setOpen(other, false);
+      setOpen(tip, open);
+    });
+    term.addEventListener('keydown', event => {
+      if (event.key !== 'Enter' && event.key !== ' ') return;
+      event.preventDefault();
+      term.click();
+    });
+  }
+  document.addEventListener('click', event => {
+    if (!event.target.closest('.tip')) for (const tip of tips) setOpen(tip, false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    for (const tip of tips.filter(tip => tip.classList.contains('open'))) {
+      setOpen(tip, false);
+      tip.querySelector('.tip-term').focus();
+    }
+  });
+})();

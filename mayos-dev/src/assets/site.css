@@ -160,6 +160,17 @@ main { display: block; flex: 1; padding: 48px 0 64px; outline: none; }
 .prose th { border-bottom-color: var(--rule); }
 .prose td:first-child { font-weight: 700; }
 
+/* Notes in posts: {% tip %} words are dotted-underlined; the note shows on hover
+   and stays open after a click or tap. It opens under the line, across the paragraph. */
+.prose p, .prose li, .prose td { position: relative; }
+.tip-term { cursor: pointer; text-decoration: underline dotted; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.tip-term:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.tip.open .tip-term { background: var(--selected); }
+.tip-box { display: none; position: absolute; left: 0; right: 0; z-index: 2; margin-top: 6px; padding: 10px 14px; border: 1px solid var(--rule); background: var(--box); font-size: 15px; line-height: 1.55; font-weight: 400; }
+.tip-box::before { content: ""; position: absolute; left: 0; right: 0; top: -12px; height: 12px; }
+.tip.open .tip-box { display: block; }
+@media (hover: hover) { .tip:hover .tip-box { display: block; } }
+
 /* Licence labels and "not confirmed" marks (Bible sources post). */
 .lic { display: inline-block; padding: 0 6px; border: 1px solid var(--ink); font-size: .87em; line-height: 1.5; white-space: nowrap; }
 .lic.pd { background: var(--ink); color: var(--bg); }
@@ -244,6 +255,9 @@ main { display: block; flex: 1; padding: 48px 0 64px; outline: none; }
 @media print {
   body { background: #fff; color: #000; }
   .tabs, .back, .search, .topics, .skip-link, .site-footer { display: none; }
+  .tip-box { display: inline; position: static; border: 0; padding: 0; background: none; }
+  .tip-box::before { content: " ("; position: static; }
+  .tip-box::after { content: ")"; }
   .container { width: 100%; padding: 0; }
   .lic.pd { background: #000; color: #fff; }
 }
