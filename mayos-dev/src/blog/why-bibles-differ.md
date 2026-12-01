@@ -23,13 +23,11 @@ topics: [Bible, Heritage]
 
 ### Why are Psalms numbered differently?
 
-The Greek Septuagint numbering is different from the Hebrew numbering. The psalms were already separate, counted poems in the 1st century AD: Acts 13:33 quotes "the second psalm", and the Septuagint calls Psalm 151 "outside the number". The Latin Vulgate, Church Slavonic and Russian Synodal Bibles follow the Greek, while English Protestant Bibles follow the Hebrew numbers.
+The Greek Septuagint numbering is different from the Hebrew numbering. The psalms were already separate, counted poems in the 1st century AD: Acts 13:33 quotes "the second psalm". The Latin Vulgate, Church Slavonic and Russian Synodal Bibles follow the Greek, while English Protestant Bibles follow the Hebrew numbers.
 
 The Greek Septuagint joins Psalms 9–10 and 114–115 and splits 116 and 147, so most psalms are one number lower.
 
-Verse numbers differ too. Hebrew Bibles count a psalm's title as verse 1, sometimes verses 1–2. English Bibles leave the title unnumbered, so verses shift: English Psalm 51:1 is Hebrew 51:3.
-
-Chapter and verse numbers came much later, in both Testaments. Today's chapters go back to Stephen Langton, around AD 1200; in the Psalms, each psalm counts as a chapter. Jewish scribes had long divided the Hebrew text into verses but did not number them. Numbering the Old Testament verses, Psalms included, is usually credited to Rabbi Isaac Nathan's Hebrew concordance of around AD 1440. Robert Estienne numbered the New Testament verses in 1551, and his 1555 Latin Bible was the first to print verse numbers within the text.
+Verse numbers shift as well. The Hebrew and the Russian Synodal count a psalm's title as verse 1, sometimes verses 1–2, while English Bibles leave it unnumbered: English Psalm 51:1 is Synodal Psalm 50:3.
 
 ### Where do the "extra" New Testament verses in the KJV and Synodal come from?
 
