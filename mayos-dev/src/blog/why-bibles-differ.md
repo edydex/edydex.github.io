@@ -27,7 +27,7 @@ The Greek Septuagint numbering is different from the Hebrew numbering. The psalm
 
 The Greek Septuagint joins Psalms 9–10 and 114–115 and splits 116 and 147, so most psalms are one number lower.
 
-Verse numbers shift as well. The Hebrew and the Russian Synodal count a psalm's title as verse 1, sometimes verses 1–2, while English Bibles leave it unnumbered: English Psalm 51:1 is Synodal Psalm 50:3.
+Verse numbers shift as well. The Hebrew and the Russian Synodal count a psalm's title as verse 1, sometimes verses 1–2, while English Bibles leave it unnumbered: English Psalm 51:1 is Synodal Psalm 50:3. Heritage aligns the Psalms to the English numbering and shows each title as verse 0.
 
 ### Where do the "extra" New Testament verses in the KJV and Synodal come from?
 
