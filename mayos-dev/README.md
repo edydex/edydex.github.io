@@ -2,9 +2,9 @@
 
 Oles Maiovskyi's personal website and blog. Built with Eleventy 3.1.7.
 
-The design follows the original mayo.onl: dark background (#1b1a19), monospace text in white, tabs with a thin rule on their left, and a thin vertical rule beside each project and post. Tabs are Projects, About Me, Blog and Reach Me (with mayo.onl's GitHub, LinkedIn and Instagram icons).
+The design follows the original mayo.onl: dark background (#1b1a19), monospace text in white, tabs with a thin rule on their left, and a thin vertical rule beside each project and post. Tabs are Projects, About Me and Blog; a Reach Me footer with email, social links and RSS is on every page.
 
-Every page carries all four tabs. Each tab still has its own address (`/projects/`, `/`, `/blog/`, `/reach-me/`), and the server opens the right one, so the site works without JavaScript. With JavaScript, `assets/site.js` switches tabs in place without reloading, keeps Back and Forward working, and runs the blog search and topic filter. No analytics, external fonts, transitions or client framework. Styles, scripts, the favicon and icons use content-hashed URL versions so a new deployment does not keep showing cached assets.
+The three tab pages each carry every tab. Each tab still has its own address (`/projects/`, `/`, `/blog/`), and the server opens the right one, so the site works without JavaScript. With JavaScript, `assets/site.js` switches tabs in place without reloading, keeps Back and Forward working, and runs the blog search and topic filter. Blog posts, topic pages and the 404 page are ordinary standalone pages. No analytics, external fonts, transitions or client framework. Styles, scripts, the favicon and icons use content-hashed URL versions so a new deployment does not keep showing cached assets.
 
 ## Edit and build
 
@@ -19,9 +19,9 @@ npm run dev
 
 Development preview: http://localhost:8086. Build output: `_site/`.
 
-- `src/_includes/tabs/`: what each tab shows: `about.njk`, `projects.njk`, `blog.njk`, `reach-me.njk`. Tab names and addresses are in `src/_data/site.json`.
+- `src/_includes/tabs/`: what each tab shows: `about.njk`, `projects.njk`, `blog.njk`. Tab names and addresses are in `src/_data/site.json`.
 - `src/_data/projects.json`: projects. Icons live in `src/assets/project-icons/`.
-- `src/_data/site.json`: email and social links.
+- `src/_data/site.json`: email and social links (shown in the footer, which lives in `src/_includes/base.njk`).
 - `src/blog/`: blog posts. To add one, create `src/blog/<address>.md` with this at the top, then write Markdown below it:
 
   ```
@@ -39,7 +39,7 @@ Development preview: http://localhost:8086. Build output: `_site/`.
 - `src/assets/site.js`: tab switching and the blog search (full text loads from `/blog/search.json` on first use).
 - `src/evidence/`: the public supporting edition of the benchmark post, copied unchanged during builds.
 
-`npm run check` checks every local link, that every page carries all four tabs with exactly one showing, and the house rules for the Bible sources post (BC/AD dates; no Khomenko, Turkoniak or Open Word Bible). It also prints how many "not confirmed" marks remain; remove one only when a primary source confirms it.
+`npm run check` checks every local link, that each tab page carries all three tabs and opens on its own, that posts are standalone pages, and the house rules for the Bible sources post (BC/AD dates; no Khomenko, Turkoniak or Open Word Bible). It also prints how many "not confirmed" marks remain; remove one only when a primary source confirms it.
 
 The benchmark post's charts and benchmark evidence are frozen supporting artifacts. The public edition preserves all scored prompts/answers and grading details but omits unrelated internal application records. `publication.json` describes the omissions and the original archive's hash. Updating an article does not rerun models.
 

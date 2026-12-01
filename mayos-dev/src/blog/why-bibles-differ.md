@@ -23,12 +23,13 @@ topics: [Bible, Heritage]
 
 ### Why are Psalms numbered differently?
 
-Two separate things are going on, and neither comes from one manuscript.
+The Greek Septuagint numbering is different from the Hebrew numbering. The psalms were already separate, counted poems in the 1st century AD: Acts 13:33 quotes "the second psalm", and the Septuagint calls Psalm 151 "outside the number". The Latin Vulgate, Church Slavonic and Russian Synodal Bibles follow the Greek, while English Protestant Bibles follow the Hebrew numbers.
 
-- **Psalm numbers.** The Greek Septuagint joins Psalms 9–10 and 114–115 and splits 116 and 147, so most psalms are one number lower. The Latin Vulgate, Church Slavonic and Russian Synodal Bibles follow the Greek: Psalm 23 is Psalm 22 there. English Protestant Bibles, and the Kulish Ukrainian Bible, follow the Hebrew numbers (its Psalm 51 is Synodal Psalm 50).
-- **Verse numbers.** Hebrew Bibles count a psalm's title as verse 1, sometimes verses 1–2. English Bibles leave the title unnumbered, so verses shift: English Psalm 51:1 is Hebrew 51:3.
+The Greek Septuagint joins Psalms 9–10 and 114–115 and splits 116 and 147, so most psalms are one number lower.
 
-Chapter and verse numbers are not original. Chapters were added around AD 1200 (credited to Stephen Langton), and New Testament verse numbers by Robert Estienne in 1551.
+Verse numbers differ too. Hebrew Bibles count a psalm's title as verse 1, sometimes verses 1–2. English Bibles leave the title unnumbered, so verses shift: English Psalm 51:1 is Hebrew 51:3.
+
+Chapter and verse numbers came much later, in both Testaments. Today's chapters go back to Stephen Langton, around AD 1200; in the Psalms, each psalm counts as a chapter. Jewish scribes had long divided the Hebrew text into verses but did not number them. Numbering the Old Testament verses, Psalms included, is usually credited to Rabbi Isaac Nathan's Hebrew concordance of around AD 1440. Robert Estienne numbered the New Testament verses in 1551, and his 1555 Latin Bible was the first to print verse numbers within the text.
 
 ### Where do the "extra" New Testament verses in the KJV and Synodal come from?
 
@@ -136,7 +137,6 @@ Because Heritage is free and open source, it uses public-domain and openly licen
 | Russian Synodal (1876) | Textus Receptus tradition | Masoretic, with Septuagint and Slavonic additions in brackets | <span class="lic pd">Public domain</span> |
 | Kulish, Nechui-Levytsky, Puluj (1903) | Greek, with Textus Receptus readings | Hebrew, partly following other translations <span class="unconf">not confirmed</span> | <span class="lic pd">Public domain</span> |
 | Ohiienko (1962) | Reportedly Nestle, keeping some traditional readings <span class="unconf">not confirmed</span> | Masoretic (Kittel's Biblia Hebraica) <span class="unconf">not confirmed</span> | <span class="lic open">CC BY-SA 3.0</span> for pre-1991 editions only, by Ukrainian Bible Society permission (2013); later disputed on Wikisource |
-| Biblica Open New Ukrainian (2022) | Greek edition not stated | Psalms only | <span class="lic open">CC BY-SA 4.0</span>, keeping the Biblica trademark |
 
 | Original-language source | What it is | Licence |
 |---|---|---|

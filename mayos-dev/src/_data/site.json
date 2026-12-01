@@ -9,7 +9,6 @@
   "tabs": [
     { "id": "projects", "label": "Projects", "url": "/projects/" },
     { "id": "about", "label": "About Me", "url": "/" },
-    { "id": "blog", "label": "Blog", "url": "/blog/" },
-    { "id": "reach-me", "label": "Reach Me", "url": "/reach-me/" }
+    { "id": "blog", "label": "Blog", "url": "/blog/" }
   ]
 }

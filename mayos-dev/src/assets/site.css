@@ -36,7 +36,7 @@ img { max-width: 100%; }
 
 /* ---------- Page frame ---------- */
 
-.container { width: min(720px, 100% - 80px); margin: 0 auto; padding: 40px 0 64px; }
+.container { width: min(720px, 100% - 80px); min-height: 100svh; margin: 0 auto; padding-top: 40px; display: flex; flex-direction: column; }
 
 .site-name {
   display: inline-block;
@@ -58,7 +58,7 @@ img { max-width: 100%; }
 .tabs a:hover { background: var(--hover); }
 .tabs a[aria-current] { background: var(--selected); }
 
-main { display: block; padding-top: 48px; outline: none; }
+main { display: block; flex: 1; padding: 48px 0 64px; outline: none; }
 
 /* ---------- About Me ---------- */
 
@@ -116,16 +116,17 @@ main { display: block; padding-top: 48px; outline: none; }
 .tags a { margin-right: 10px; text-decoration: none; white-space: nowrap; }
 .tags a:hover { text-decoration: underline; }
 .empty { color: var(--soft); }
-.feed-link { margin: 40px 0 0; font-size: 15px; }
 
-/* ---------- Reach Me ---------- */
+/* ---------- Footer (Reach me) ---------- */
 
-.reach p { font-size: 22px; line-height: 1.35; margin: 0 0 14px; }
-.reach a { text-decoration: none; }
-.socials { display: flex; justify-content: center; gap: 8px; padding-top: 16px; }
-.socials a { display: block; width: 50px; height: 50px; border-radius: 8px; }
-.socials a:hover { background: #aaa; }
-.socials img { display: block; width: 50px; height: 50px; }
+.site-footer { padding: 24px 0 26px; border-top: 1px solid var(--faint); color: var(--soft); font-size: 13px; }
+.site-footer p { margin: 0; }
+.site-footer a { text-decoration: none; }
+.site-footer a:hover { color: var(--ink); text-decoration: underline; }
+.footer-contact { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px 20px; margin-bottom: 24px; }
+.eyebrow { margin-right: 18px; color: var(--ink); font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.socials { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+.footer-bottom { display: flex; justify-content: space-between; font-size: 11px; }
 
 /* ---------- Posts, topic pages, 404 ---------- */
 
@@ -204,13 +205,16 @@ main { display: block; padding-top: 48px; outline: none; }
 
 @media (max-width: 560px) {
   .container { width: calc(100% - 32px); padding-top: 28px; }
+  main { padding-bottom: 48px; }
+  .footer-contact { display: block; }
+  .socials { margin-top: 12px; }
   .site-name { display: block; margin: 8px 0 36px; font-size: 30px; text-align: center; }
   .tabs { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 14px; }
   .tabs a { flex: 1; min-width: 0; padding: 10px 2px; text-align: center; }
   .tabs a:first-child { border-left: 0; }
   main { padding-top: 32px; }
 
-  .about p, .verse, .reach p { font-size: 17px; }
+  .about p, .verse { font-size: 17px; }
   .verse { margin-top: 40px; }
 
   .project { align-items: center; gap: 14px; padding-left: 12px; margin-bottom: 20px; }
@@ -239,7 +243,7 @@ main { display: block; padding-top: 48px; outline: none; }
 
 @media print {
   body { background: #fff; color: #000; }
-  .tabs, .back, .search, .topics, .skip-link { display: none; }
+  .tabs, .back, .search, .topics, .skip-link, .site-footer { display: none; }
   .container { width: 100%; padding: 0; }
   .lic.pd { background: #000; color: #fff; }
 }

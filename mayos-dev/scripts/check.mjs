@@ -23,18 +23,18 @@ const audit=JSON.parse(fs.readFileSync(path.join(pub,'records/workflow-content-a
 assert.equal(audit.models.qwen.contentCorrect,24);assert.equal(audit.models.strata.contentCorrect,24);
 assert.ok(!fs.existsSync(path.join(pub,'integration')));
 assert.ok(!fs.readFileSync(path.join(root,'blog/flash-next-local-benchmark/index.html'),'utf8').includes('32 GB home PC'));
-// Every page carries all four tabs so they switch without reloading; exactly one panel shows.
-const tabPaths=['/projects/','/','/blog/','/reach-me/'];
+// The tab pages carry every tab so they switch without reloading, and each opens on its own tab
+// (so links work without JavaScript). Blog posts and other pages are ordinary pages with no tab panels.
+const tabPages={'/projects/':'projects/index.html','/':'index.html','/blog/':'blog/index.html'};
 for(const file of files.filter(f=>f.endsWith('.html')&&!f.includes(`${path.sep}evidence${path.sep}`))){
  const html=fs.readFileSync(file,'utf8');
- for(const tab of tabPaths)assert.ok(html.includes(`data-panel="${tab}"`),`${file} is missing the ${tab} tab`);
- const panels=[...html.matchAll(/<(?:section|div) class="panel[^"]*"[^>]*>/g)].map(m=>m[0]);
- assert.equal(panels.filter(tag=>!/\shidden[\s>]/.test(tag)).length,1,`${file} must show exactly one panel`);
-}
-// Each tab's own address opens with that tab showing (so links work without JavaScript).
-for(const [tab,file] of [['/projects/','projects/index.html'],['/','index.html'],['/blog/','blog/index.html'],['/reach-me/','reach-me/index.html']]){
- const html=fs.readFileSync(path.join(root,file),'utf8');
- assert.match(html,new RegExp(`data-panel="${tab}" data-title="[^"]*">`),`${file} should open on the ${tab} tab`);
+ const panels=[...html.matchAll(/<section class="panel[^"]*"[^>]*>/g)].map(m=>m[0]);
+ const tab=Object.keys(tabPages).find(t=>path.join(root,tabPages[t])===file);
+ if(!tab){assert.equal(panels.length,0,`${file} should be a standalone page`);continue;}
+ for(const t of Object.keys(tabPages))assert.ok(html.includes(`data-panel="${t}"`),`${file} is missing the ${t} tab`);
+ const visible=panels.filter(tag=>!/\shidden[\s>]/.test(tag));
+ assert.equal(visible.length,1,`${file} must show exactly one tab`);
+ assert.ok(visible[0].includes(`data-panel="${tab}"`),`${file} should open on the ${tab} tab`);
 }
 // House rules for the Bible sources post.
 const bible=fs.readFileSync(path.join(root,'blog/why-bibles-differ/index.html'),'utf8');

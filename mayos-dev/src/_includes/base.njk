@@ -1,8 +1,8 @@
 {#-
-  Every page carries all four tabs (from site.tabs in _data/site.json).
-  The server shows the right one; assets/site.js then switches tabs without
-  reloading the page. Posts, topic pages and the 404 page add one more panel
-  with their own content.
+  The page frame. The tab pages (/, /projects/, /blog/) each carry every tab
+  (site.tabs in _data/site.json): the server shows the right one and
+  assets/site.js switches tabs without reloading. Blog posts, topic pages and
+  the 404 page are ordinary pages with only their own content.
 -#}
 {%- set current = tab or section -%}
 {%- set pageTitle = (title + ' · ' + site.name) if title else site.name -%}
@@ -39,17 +39,23 @@
       </nav>
     </header>
     <main id="main" tabindex="-1">
+      {%- if tab %}
       {%- for t in site.tabs %}
       <section class="panel panel-{{ t.id }}" data-panel="{{ t.url }}" data-title="{{ (t.label + ' · ' + site.name) if t.id != 'about' else site.name }}"{% if tab != t.id %} hidden{% endif %}>
         {% include "tabs/" + t.id + ".njk" %}
       </section>
       {%- endfor %}
-      {%- if not tab %}
-      <div class="panel" data-panel="{{ page.url }}" data-section="{{ section }}" data-title="{{ pageTitle }}">
-        {{ content | safe }}
-      </div>
+      {%- else %}
+      {{ content | safe }}
       {%- endif %}
     </main>
+    <footer class="site-footer">
+      <div class="footer-contact" id="contact-title">
+        <p><span class="eyebrow">Reach me</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+        <p class="socials"><a href="{{ site.github }}">GitHub ↗</a><a href="{{ site.linkedin }}">LinkedIn ↗</a><a href="{{ site.instagram }}">Instagram ↗</a></p>
+      </div>
+      <div class="footer-bottom"><span>Oles Maiovskyi · 2026</span><a href="/feed.xml">RSS</a></div>
+    </footer>
   </div>
 </body>
 </html>

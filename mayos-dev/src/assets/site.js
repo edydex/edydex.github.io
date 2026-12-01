@@ -2,24 +2,24 @@
 // Without JavaScript every link still works as a normal page.
 
 // --- Tabs -------------------------------------------------------------------
-// Each page holds every tab as a panel: <section data-panel="/projects/">.
-// Clicking a link to one of those addresses shows that panel in place and
-// updates the address bar, so Back and Forward still work.
+// The tab pages (/, /projects/, /blog/) hold every tab as a panel:
+// <section data-panel="/projects/">. Clicking a link to one of those addresses
+// shows that panel in place and updates the address bar, so Back and Forward
+// still work. Blog posts are ordinary pages, so links to them load normally.
 (() => {
   const panels = new Map([...document.querySelectorAll('[data-panel]')].map(panel => [panel.dataset.panel, panel]));
+  if (!panels.size) return;
   const nav = document.querySelector('.tabs');
   const tabLinks = [...nav.querySelectorAll('a')];
   const shown = [...panels.values()].find(panel => !panel.hidden);
-  if (shown && !panels.has(location.pathname)) panels.set(location.pathname, shown); // e.g. the 404 page
+  if (shown && !panels.has(location.pathname)) panels.set(location.pathname, shown); // e.g. /index.html
 
   const show = path => {
     const panel = panels.get(path);
     if (!panel) return false;
     for (const other of panels.values()) other.hidden = other !== panel;
     for (const link of tabLinks) {
-      const target = new URL(link.href).pathname;
-      if (target === path) link.setAttribute('aria-current', 'page');
-      else if (panel.dataset.section && panels.get(target)?.classList.contains(`panel-${panel.dataset.section}`)) link.setAttribute('aria-current', 'true');
+      if (panels.get(new URL(link.href).pathname) === panel) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');
     }
     document.title = panel.dataset.title;
