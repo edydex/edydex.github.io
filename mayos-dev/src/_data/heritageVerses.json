@@ -1,0 +1,1845 @@
+{
+ "format": "heritage-verses/1",
+ "source": "Heritage Study Bible",
+ "sourceUrl": "https://heritage.faith",
+ "numbering": "Verse numbers follow the English (KJV/BSB) numbering.",
+ "translations": {
+  "KJV": {
+   "abbr": "KJV",
+   "name": "King James Version",
+   "language": "en",
+   "license": "Public Domain",
+   "credit": "King James Version. Public Domain.",
+   "newTestamentSource": "Textus Receptus"
+  },
+  "BSB": {
+   "abbr": "BSB",
+   "name": "Berean Standard Bible",
+   "language": "en",
+   "license": "Public Domain (CC0)",
+   "credit": "Berean Standard Bible. Public Domain (CC0).",
+   "newTestamentSource": "Critical-text tradition"
+  }
+ },
+ "passages": {
+  "1 John 5:7–8": {
+   "reference": "1 John 5:7–8",
+   "book": "1 John",
+   "startChapter": 5,
+   "startVerse": 7,
+   "endChapter": 5,
+   "endVerse": 8,
+   "url": "https://heritage.faith/#/1-john/5/7-8",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/1-john/5/7-8?t=KJV",
+     "verses": [
+      {
+       "chapter": 5,
+       "verse": 7,
+       "text": "For there are three that bear record in heaven, the Father, the Word, and the Holy Ghost: and these three are one.",
+       "marks": [
+        {
+         "start": 37,
+         "end": 114,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "For there are three that bear record [[in heaven, the Father, the Word, and the Holy Ghost: and these three are one.]]"
+      },
+      {
+       "chapter": 5,
+       "verse": 8,
+       "text": "And there are three that bear witness in earth, the spirit, and the water, and the blood: and these three agree in one.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 47,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[And there are three that bear witness in earth,]] the spirit, and the water, and the blood: and these three agree in one."
+      }
+     ],
+     "notes": {
+      "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/1-john/5/7-8?t=BSB",
+     "verses": [
+      {
+       "chapter": 5,
+       "verse": 7,
+       "text": "For there are three that testify:"
+      },
+      {
+       "chapter": 5,
+       "verse": 8,
+       "text": "the Spirit, the water, and the blood—and these three are in agreement."
+      }
+     ]
+    }
+   }
+  },
+  "1 Samuel 10:27": {
+   "reference": "1 Samuel 10:27",
+   "book": "1 Samuel",
+   "startChapter": 10,
+   "startVerse": 27,
+   "endChapter": 10,
+   "endVerse": 27,
+   "url": "https://heritage.faith/#/1-samuel/10/27",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/1-samuel/10/27?t=KJV",
+     "verses": [
+      {
+       "chapter": 10,
+       "verse": 27,
+       "text": "But the children of Belial said, How shall this man save us? And they despised him, and brought him no presents. But he held his peace."
+      }
+     ]
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/1-samuel/10/27?t=BSB",
+     "verses": [
+      {
+       "chapter": 10,
+       "verse": 27,
+       "text": "But some worthless men said, “How can this man save us?” So they despised him and brought him no gifts; but Saul remained silent about it."
+      }
+     ]
+    }
+   }
+  },
+  "1 Samuel 10:27–11:1": {
+   "reference": "1 Samuel 10:27–11:1",
+   "book": "1 Samuel",
+   "startChapter": 10,
+   "startVerse": 27,
+   "endChapter": 11,
+   "endVerse": 1,
+   "url": "https://heritage.faith/#/1-samuel/10/27-11:1",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/1-samuel/10/27-11:1?t=KJV",
+     "verses": [
+      {
+       "chapter": 10,
+       "verse": 27,
+       "text": "But the children of Belial said, How shall this man save us? And they despised him, and brought him no presents. But he held his peace."
+      },
+      {
+       "chapter": 11,
+       "verse": 1,
+       "text": "THEN Nahash the Ammonite came up, and encamped against Jabesh-gilead: and all the men of Jabesh said unto Nahash, Make a covenant with us, and we will serve thee."
+      }
+     ]
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/1-samuel/10/27-11:1?t=BSB",
+     "verses": [
+      {
+       "chapter": 10,
+       "verse": 27,
+       "text": "But some worthless men said, “How can this man save us?” So they despised him and brought him no gifts; but Saul remained silent about it."
+      },
+      {
+       "chapter": 11,
+       "verse": 1,
+       "text": "Soon Nahash the Ammonite came up and laid siege to Jabesh-gilead. All the men of Jabesh said to him, “Make a treaty with us, and we will serve you.”"
+      }
+     ]
+    }
+   }
+  },
+  "1 Samuel 17:4": {
+   "reference": "1 Samuel 17:4",
+   "book": "1 Samuel",
+   "startChapter": 17,
+   "startVerse": 4,
+   "endChapter": 17,
+   "endVerse": 4,
+   "url": "https://heritage.faith/#/1-samuel/17/4",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/1-samuel/17/4?t=KJV",
+     "verses": [
+      {
+       "chapter": 17,
+       "verse": 4,
+       "text": "And there went out a champion out of the camp of the Philistines, named Goliath, of Gath, whose height was six cubits and a span.",
+       "paragraph": true
+      }
+     ]
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/1-samuel/17/4?t=BSB",
+     "verses": [
+      {
+       "chapter": 17,
+       "verse": 4,
+       "text": "Then a champion named Goliath, who was from Gath, came out from the Philistine camp. He was six cubits and a span in height,"
+      }
+     ]
+    }
+   }
+  },
+  "Acts 15:34": {
+   "reference": "Acts 15:34",
+   "book": "Acts",
+   "startChapter": 15,
+   "startVerse": 34,
+   "endChapter": 15,
+   "endVerse": 34,
+   "url": "https://heritage.faith/#/acts/15/34",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/acts/15/34?t=KJV",
+     "verses": [
+      {
+       "chapter": 15,
+       "verse": 34,
+       "text": "Notwithstanding it pleased Silas to abide there still.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 54,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Notwithstanding it pleased Silas to abide there still.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/acts/15/34?t=BSB",
+     "verses": [],
+     "missing": [
+      "15:34"
+     ]
+    }
+   }
+  },
+  "Acts 24:7": {
+   "reference": "Acts 24:7",
+   "book": "Acts",
+   "startChapter": 24,
+   "startVerse": 7,
+   "endChapter": 24,
+   "endVerse": 7,
+   "url": "https://heritage.faith/#/acts/24/7",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/acts/24/7?t=KJV",
+     "verses": [
+      {
+       "chapter": 24,
+       "verse": 7,
+       "text": "But the chief captain Lysias came upon us, and with great violence took him away out of our hands,",
+       "marks": [
+        {
+         "start": 0,
+         "end": 98,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[But the chief captain Lysias came upon us, and with great violence took him away out of our hands,]]"
+      }
+     ],
+     "notes": {
+      "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/acts/24/7?t=BSB",
+     "verses": [],
+     "missing": [
+      "24:7"
+     ]
+    }
+   }
+  },
+  "Acts 28:29": {
+   "reference": "Acts 28:29",
+   "book": "Acts",
+   "startChapter": 28,
+   "startVerse": 29,
+   "endChapter": 28,
+   "endVerse": 29,
+   "url": "https://heritage.faith/#/acts/28/29",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/acts/28/29?t=KJV",
+     "verses": [
+      {
+       "chapter": 28,
+       "verse": 29,
+       "text": "And when he had said these words, the Jews departed, and had great reasoning among themselves.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 94,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[And when he had said these words, the Jews departed, and had great reasoning among themselves.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/acts/28/29?t=BSB",
+     "verses": [],
+     "missing": [
+      "28:29"
+     ]
+    }
+   }
+  },
+  "Acts 8:37": {
+   "reference": "Acts 8:37",
+   "book": "Acts",
+   "startChapter": 8,
+   "startVerse": 37,
+   "endChapter": 8,
+   "endVerse": 37,
+   "url": "https://heritage.faith/#/acts/8/37",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/acts/8/37?t=KJV",
+     "verses": [
+      {
+       "chapter": 8,
+       "verse": 37,
+       "text": "And Philip said, If thou believest with all thine heart, thou mayest. And he answered and said, I believe that Jesus Christ is the Son of God.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 142,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[And Philip said, If thou believest with all thine heart, thou mayest. And he answered and said, I believe that Jesus Christ is the Son of God.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/acts/8/37?t=BSB",
+     "verses": [],
+     "missing": [
+      "8:37"
+     ]
+    }
+   }
+  },
+  "Deuteronomy 32:43": {
+   "reference": "Deuteronomy 32:43",
+   "book": "Deuteronomy",
+   "startChapter": 32,
+   "startVerse": 43,
+   "endChapter": 32,
+   "endVerse": 43,
+   "url": "https://heritage.faith/#/deuteronomy/32/43",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/deuteronomy/32/43?t=KJV",
+     "verses": [
+      {
+       "chapter": 32,
+       "verse": 43,
+       "text": "Rejoice, O ye nations, with his people: for he will avenge the blood of his servants, and will render vengeance to his adversaries, and will be merciful unto his land, and to his people."
+      }
+     ]
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/deuteronomy/32/43?t=BSB",
+     "verses": [
+      {
+       "chapter": 32,
+       "verse": 43,
+       "text": "Rejoice, O heavens, with Him, and let all God’s angels worship Him. Rejoice, O nations, with His people; for He will avenge the blood of His children. He will take vengeance on His adversaries and repay those who hate Him; He will cleanse His land and His people."
+      }
+     ]
+    }
+   }
+  },
+  "Deuteronomy 32:8": {
+   "reference": "Deuteronomy 32:8",
+   "book": "Deuteronomy",
+   "startChapter": 32,
+   "startVerse": 8,
+   "endChapter": 32,
+   "endVerse": 8,
+   "url": "https://heritage.faith/#/deuteronomy/32/8",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/deuteronomy/32/8?t=KJV",
+     "verses": [
+      {
+       "chapter": 32,
+       "verse": 8,
+       "text": "When the most High divided to the nations their inheritance, when he separated the sons of Adam, he set the bounds of the people according to the number of the children of Israel."
+      }
+     ]
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/deuteronomy/32/8?t=BSB",
+     "verses": [
+      {
+       "chapter": 32,
+       "verse": 8,
+       "text": "When the Most High gave the nations their inheritance, when He divided the sons of man, He set the boundaries of the peoples according to the number of the sons of God."
+      }
+     ]
+    }
+   }
+  },
+  "Exodus 1:5": {
+   "reference": "Exodus 1:5",
+   "book": "Exodus",
+   "startChapter": 1,
+   "startVerse": 5,
+   "endChapter": 1,
+   "endVerse": 5,
+   "url": "https://heritage.faith/#/exodus/1/5",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/exodus/1/5?t=KJV",
+     "verses": [
+      {
+       "chapter": 1,
+       "verse": 5,
+       "text": "And all the souls that came out of the loins of Jacob were seventy souls: for Joseph was in Egypt already."
+      }
+     ]
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/exodus/1/5?t=BSB",
+     "verses": [
+      {
+       "chapter": 1,
+       "verse": 5,
+       "text": "The descendants of Jacob numbered seventy in all, including Joseph, who was already in Egypt."
+      }
+     ]
+    }
+   }
+  },
+  "Genesis 4:8": {
+   "reference": "Genesis 4:8",
+   "book": "Genesis",
+   "startChapter": 4,
+   "startVerse": 8,
+   "endChapter": 4,
+   "endVerse": 8,
+   "url": "https://heritage.faith/#/genesis/4/8",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/genesis/4/8?t=KJV",
+     "verses": [
+      {
+       "chapter": 4,
+       "verse": 8,
+       "text": "And Cain talked with Abel his brother: and it came to pass, when they were in the field, that Cain rose up against Abel his brother, and slew him."
+      }
+     ]
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/genesis/4/8?t=BSB",
+     "verses": [
+      {
+       "chapter": 4,
+       "verse": 8,
+       "text": "Then Cain said to his brother Abel, “Let us go out to the field.” And while they were in the field, Cain rose up against his brother Abel and killed him."
+      }
+     ]
+    }
+   }
+  },
+  "Isaiah 53:11": {
+   "reference": "Isaiah 53:11",
+   "book": "Isaiah",
+   "startChapter": 53,
+   "startVerse": 11,
+   "endChapter": 53,
+   "endVerse": 11,
+   "url": "https://heritage.faith/#/isaiah/53/11",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/isaiah/53/11?t=KJV",
+     "verses": [
+      {
+       "chapter": 53,
+       "verse": 11,
+       "text": "He shall see of the travail of his soul, and shall be satisfied: by his knowledge shall my righteous servant justify many; for he shall bear their iniquities."
+      }
+     ]
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/isaiah/53/11?t=BSB",
+     "verses": [
+      {
+       "chapter": 53,
+       "verse": 11,
+       "text": "After the anguish of His soul, He will see the light of life and be satisfied. By His knowledge My righteous Servant will justify many, and He will bear their iniquities."
+      }
+     ]
+    }
+   }
+  },
+  "John 5:4": {
+   "reference": "John 5:4",
+   "book": "John",
+   "startChapter": 5,
+   "startVerse": 4,
+   "endChapter": 5,
+   "endVerse": 4,
+   "url": "https://heritage.faith/#/john/5/4",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/john/5/4?t=KJV",
+     "verses": [
+      {
+       "chapter": 5,
+       "verse": 4,
+       "text": "For an angel went down at a certain season into the pool, and troubled the water: whosoever then first after the troubling of the water stepped in was made whole of whatsoever disease he had.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 191,
+         "note": "early",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[For an angel went down at a certain season into the pool, and troubled the water: whosoever then first after the troubling of the water stepped in was made whole of whatsoever disease he had.]]"
+      }
+     ],
+     "notes": {
+      "early": "Heritage mark: Codex Sinaiticus and other early Greek manuscripts do not contain these words."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/john/5/4?t=BSB",
+     "verses": [],
+     "missing": [
+      "5:4"
+     ]
+    }
+   }
+  },
+  "John 7:53–8:11": {
+   "reference": "John 7:53–8:11",
+   "book": "John",
+   "startChapter": 7,
+   "startVerse": 53,
+   "endChapter": 8,
+   "endVerse": 11,
+   "url": "https://heritage.faith/#/john/7/53-8:11",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/john/7/53-8:11?t=KJV",
+     "verses": [
+      {
+       "chapter": 7,
+       "verse": 53,
+       "text": "And every man went unto his own house.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 38,
+         "note": "early",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[And every man went unto his own house.]]"
+      },
+      {
+       "chapter": 8,
+       "verse": 1,
+       "text": "JESUS went unto the mount of Olives.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 36,
+         "note": "early",
+         "open": true,
+         "close": false
+        }
+       ],
+       "bracketed": "[[JESUS went unto the mount of Olives."
+      },
+      {
+       "chapter": 8,
+       "verse": 2,
+       "text": "And early in the morning he came again into the temple, and all the people came unto him; and he sat down, and taught them.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 123,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And early in the morning he came again into the temple, and all the people came unto him; and he sat down, and taught them."
+      },
+      {
+       "chapter": 8,
+       "verse": 3,
+       "text": "And the scribes and Pharisees brought unto him a woman taken in adultery; and when they had set her in the midst,",
+       "marks": [
+        {
+         "start": 0,
+         "end": 113,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And the scribes and Pharisees brought unto him a woman taken in adultery; and when they had set her in the midst,"
+      },
+      {
+       "chapter": 8,
+       "verse": 4,
+       "text": "They say unto him, Master, this woman was taken in adultery, in the very act.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 77,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "They say unto him, Master, this woman was taken in adultery, in the very act."
+      },
+      {
+       "chapter": 8,
+       "verse": 5,
+       "text": "Now Moses in the law commanded us, that such should be stoned: but what sayest thou?",
+       "marks": [
+        {
+         "start": 0,
+         "end": 84,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Now Moses in the law commanded us, that such should be stoned: but what sayest thou?"
+      },
+      {
+       "chapter": 8,
+       "verse": 6,
+       "text": "This they said, tempting him, that they might have to accuse him. But Jesus stooped down, and with his finger wrote on the ground, as though he heard them not.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 159,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "This they said, tempting him, that they might have to accuse him. But Jesus stooped down, and with his finger wrote on the ground, as though he heard them not."
+      },
+      {
+       "chapter": 8,
+       "verse": 7,
+       "text": "So when they continued asking him, he lifted up himself, and said unto them, He that is without sin among you, let him first cast a stone at her.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 145,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "So when they continued asking him, he lifted up himself, and said unto them, He that is without sin among you, let him first cast a stone at her."
+      },
+      {
+       "chapter": 8,
+       "verse": 8,
+       "text": "And again he stooped down, and wrote on the ground.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 51,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And again he stooped down, and wrote on the ground."
+      },
+      {
+       "chapter": 8,
+       "verse": 9,
+       "text": "And they which heard it, being convicted by their own conscience, went out one by one, beginning at the eldest, even unto the last: and Jesus was left alone, and the woman standing in the midst.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 194,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And they which heard it, being convicted by their own conscience, went out one by one, beginning at the eldest, even unto the last: and Jesus was left alone, and the woman standing in the midst."
+      },
+      {
+       "chapter": 8,
+       "verse": 10,
+       "text": "When Jesus had lifted up himself, and saw none but the woman, he said unto her, Woman, where are those thine accusers? hath no man condemned thee?",
+       "marks": [
+        {
+         "start": 0,
+         "end": 146,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "When Jesus had lifted up himself, and saw none but the woman, he said unto her, Woman, where are those thine accusers? hath no man condemned thee?"
+      },
+      {
+       "chapter": 8,
+       "verse": 11,
+       "text": "She said, No man, Lord. And Jesus said unto her, Neither do I condemn thee: go, and sin no more.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 96,
+         "note": "early",
+         "open": false,
+         "close": true
+        }
+       ],
+       "bracketed": "She said, No man, Lord. And Jesus said unto her, Neither do I condemn thee: go, and sin no more.]]"
+      }
+     ],
+     "notes": {
+      "early": "Heritage mark: Codex Sinaiticus and other early Greek manuscripts do not contain these words."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/john/7/53-8:11?t=BSB",
+     "verses": [
+      {
+       "chapter": 7,
+       "verse": 53,
+       "text": "Then each went to his own home.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 31,
+         "note": "early",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Then each went to his own home.]]"
+      },
+      {
+       "chapter": 8,
+       "verse": 1,
+       "text": "But Jesus went to the Mount of Olives.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 38,
+         "note": "early",
+         "open": true,
+         "close": false
+        }
+       ],
+       "bracketed": "[[But Jesus went to the Mount of Olives."
+      },
+      {
+       "chapter": 8,
+       "verse": 2,
+       "text": "Early in the morning He went back into the temple courts. All the people came to Him, and He sat down to teach them.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 116,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Early in the morning He went back into the temple courts. All the people came to Him, and He sat down to teach them."
+      },
+      {
+       "chapter": 8,
+       "verse": 3,
+       "text": "The scribes and Pharisees, however, brought to Him a woman caught in adultery. They made her stand before them",
+       "marks": [
+        {
+         "start": 0,
+         "end": 110,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "The scribes and Pharisees, however, brought to Him a woman caught in adultery. They made her stand before them"
+      },
+      {
+       "chapter": 8,
+       "verse": 4,
+       "text": "and said, “Teacher, this woman was caught in the act of adultery.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 65,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "and said, “Teacher, this woman was caught in the act of adultery."
+      },
+      {
+       "chapter": 8,
+       "verse": 5,
+       "text": "In the Law Moses commanded us to stone such a woman. So what do You say?”",
+       "marks": [
+        {
+         "start": 0,
+         "end": 73,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "In the Law Moses commanded us to stone such a woman. So what do You say?”"
+      },
+      {
+       "chapter": 8,
+       "verse": 6,
+       "text": "They said this to test Him, in order to have a basis for accusing Him. But Jesus bent down and began to write on the ground with His finger.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 140,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "They said this to test Him, in order to have a basis for accusing Him. But Jesus bent down and began to write on the ground with His finger."
+      },
+      {
+       "chapter": 8,
+       "verse": 7,
+       "text": "When they continued to question Him, He straightened up and said to them, “Let him who is without sin among you be the first to cast a stone at her.”",
+       "marks": [
+        {
+         "start": 0,
+         "end": 149,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "When they continued to question Him, He straightened up and said to them, “Let him who is without sin among you be the first to cast a stone at her.”"
+      },
+      {
+       "chapter": 8,
+       "verse": 8,
+       "text": "And again He bent down and wrote on the ground.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 47,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And again He bent down and wrote on the ground."
+      },
+      {
+       "chapter": 8,
+       "verse": 9,
+       "text": "When they heard this, they began to go away one by one, beginning with the older ones, until only Jesus was left, with the woman standing there.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 144,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "When they heard this, they began to go away one by one, beginning with the older ones, until only Jesus was left, with the woman standing there."
+      },
+      {
+       "chapter": 8,
+       "verse": 10,
+       "text": "Then Jesus straightened up and asked her, “Woman, where are your accusers? Has no one condemned you?”",
+       "marks": [
+        {
+         "start": 0,
+         "end": 101,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Then Jesus straightened up and asked her, “Woman, where are your accusers? Has no one condemned you?”"
+      },
+      {
+       "chapter": 8,
+       "verse": 11,
+       "text": "“No one, Lord,” she answered. “Then neither do I condemn you,” Jesus declared. “Now go and sin no more.”",
+       "marks": [
+        {
+         "start": 0,
+         "end": 104,
+         "note": "early",
+         "open": false,
+         "close": true
+        }
+       ],
+       "bracketed": "“No one, Lord,” she answered. “Then neither do I condemn you,” Jesus declared. “Now go and sin no more.”]]"
+      }
+     ],
+     "notes": {
+      "early": "Heritage mark: Codex Sinaiticus and other early Greek manuscripts do not contain these words."
+     }
+    }
+   }
+  },
+  "Luke 17:36": {
+   "reference": "Luke 17:36",
+   "book": "Luke",
+   "startChapter": 17,
+   "startVerse": 36,
+   "endChapter": 17,
+   "endVerse": 36,
+   "url": "https://heritage.faith/#/luke/17/36",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/luke/17/36?t=KJV",
+     "verses": [
+      {
+       "chapter": 17,
+       "verse": 36,
+       "text": "Two men shall be in the field; the one shall be taken, and the other left.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 74,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Two men shall be in the field; the one shall be taken, and the other left.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/luke/17/36?t=BSB",
+     "verses": [],
+     "missing": [
+      "17:36"
+     ]
+    }
+   }
+  },
+  "Luke 23:17": {
+   "reference": "Luke 23:17",
+   "book": "Luke",
+   "startChapter": 23,
+   "startVerse": 17,
+   "endChapter": 23,
+   "endVerse": 17,
+   "url": "https://heritage.faith/#/luke/23/17",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/luke/23/17?t=KJV",
+     "verses": [
+      {
+       "chapter": 23,
+       "verse": 17,
+       "text": "(For of necessity he must release one unto them at the feast.)",
+       "marks": [
+        {
+         "start": 0,
+         "end": 62,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[(For of necessity he must release one unto them at the feast.)]]"
+      }
+     ],
+     "notes": {
+      "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/luke/23/17?t=BSB",
+     "verses": [],
+     "missing": [
+      "23:17"
+     ]
+    }
+   }
+  },
+  "Mark 11:26": {
+   "reference": "Mark 11:26",
+   "book": "Mark",
+   "startChapter": 11,
+   "startVerse": 26,
+   "endChapter": 11,
+   "endVerse": 26,
+   "url": "https://heritage.faith/#/mark/11/26",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/mark/11/26?t=KJV",
+     "verses": [
+      {
+       "chapter": 11,
+       "verse": 26,
+       "text": "But if ye do not forgive, neither will your Father which is in heaven forgive your trespasses.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 94,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[But if ye do not forgive, neither will your Father which is in heaven forgive your trespasses.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/mark/11/26?t=BSB",
+     "verses": [],
+     "missing": [
+      "11:26"
+     ]
+    }
+   }
+  },
+  "Mark 15:28": {
+   "reference": "Mark 15:28",
+   "book": "Mark",
+   "startChapter": 15,
+   "startVerse": 28,
+   "endChapter": 15,
+   "endVerse": 28,
+   "url": "https://heritage.faith/#/mark/15/28",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/mark/15/28?t=KJV",
+     "verses": [
+      {
+       "chapter": 15,
+       "verse": 28,
+       "text": "And the scripture was fulfilled, which saith, And he was numbered with the transgressors.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 89,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[And the scripture was fulfilled, which saith, And he was numbered with the transgressors.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/mark/15/28?t=BSB",
+     "verses": [],
+     "missing": [
+      "15:28"
+     ]
+    }
+   }
+  },
+  "Mark 16:9–20": {
+   "reference": "Mark 16:9–20",
+   "book": "Mark",
+   "startChapter": 16,
+   "startVerse": 9,
+   "endChapter": 16,
+   "endVerse": 20,
+   "url": "https://heritage.faith/#/mark/16/9-20",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/mark/16/9-20?t=KJV",
+     "verses": [
+      {
+       "chapter": 16,
+       "verse": 9,
+       "text": "Now when Jesus was risen early the first day of the week, he appeared first to Mary Magdalene, out of whom he had cast seven devils.",
+       "paragraph": true,
+       "marks": [
+        {
+         "start": 0,
+         "end": 132,
+         "note": "early",
+         "open": true,
+         "close": false
+        }
+       ],
+       "bracketed": "[[Now when Jesus was risen early the first day of the week, he appeared first to Mary Magdalene, out of whom he had cast seven devils."
+      },
+      {
+       "chapter": 16,
+       "verse": 10,
+       "text": "And she went and told them that had been with him, as they mourned and wept.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 76,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And she went and told them that had been with him, as they mourned and wept."
+      },
+      {
+       "chapter": 16,
+       "verse": 11,
+       "text": "And they, when they had heard that he was alive, and had been seen of her, believed not.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 88,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And they, when they had heard that he was alive, and had been seen of her, believed not."
+      },
+      {
+       "chapter": 16,
+       "verse": 12,
+       "text": "After that he appeared in another form unto two of them, as they walked, and went into the country.",
+       "paragraph": true,
+       "marks": [
+        {
+         "start": 0,
+         "end": 99,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "After that he appeared in another form unto two of them, as they walked, and went into the country."
+      },
+      {
+       "chapter": 16,
+       "verse": 13,
+       "text": "And they went and told it unto the residue: neither believed they them.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 71,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And they went and told it unto the residue: neither believed they them."
+      },
+      {
+       "chapter": 16,
+       "verse": 14,
+       "text": "Afterward he appeared unto the eleven as they sat at meat, and upbraided them with their unbelief and hardness of heart, because they believed not them which had seen him after he was risen.",
+       "paragraph": true,
+       "marks": [
+        {
+         "start": 0,
+         "end": 190,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Afterward he appeared unto the eleven as they sat at meat, and upbraided them with their unbelief and hardness of heart, because they believed not them which had seen him after he was risen."
+      },
+      {
+       "chapter": 16,
+       "verse": 15,
+       "text": "And he said unto them, Go ye into all the world, and preach the gospel to every creature.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 89,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And he said unto them, Go ye into all the world, and preach the gospel to every creature."
+      },
+      {
+       "chapter": 16,
+       "verse": 16,
+       "text": "He that believeth and is baptized shall be saved; but he that believeth not shall be damned.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 92,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "He that believeth and is baptized shall be saved; but he that believeth not shall be damned."
+      },
+      {
+       "chapter": 16,
+       "verse": 17,
+       "text": "And these signs shall follow them that believe; In my name shall they cast out devils; they shall speak with new tongues;",
+       "marks": [
+        {
+         "start": 0,
+         "end": 121,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And these signs shall follow them that believe; In my name shall they cast out devils; they shall speak with new tongues;"
+      },
+      {
+       "chapter": 16,
+       "verse": 18,
+       "text": "They shall take up serpents; and if they drink any deadly thing, it shall not hurt them; they shall lay hands on the sick, and they shall recover.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 146,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "They shall take up serpents; and if they drink any deadly thing, it shall not hurt them; they shall lay hands on the sick, and they shall recover."
+      },
+      {
+       "chapter": 16,
+       "verse": 19,
+       "text": "So then after the Lord had spoken unto them, he was received up into heaven, and sat on the right hand of God.",
+       "paragraph": true,
+       "marks": [
+        {
+         "start": 0,
+         "end": 110,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "So then after the Lord had spoken unto them, he was received up into heaven, and sat on the right hand of God."
+      },
+      {
+       "chapter": 16,
+       "verse": 20,
+       "text": "And they went forth, and preached every where, the Lord working with them, and confirming the word with signs following. Amen.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 126,
+         "note": "early",
+         "open": false,
+         "close": true
+        }
+       ],
+       "bracketed": "And they went forth, and preached every where, the Lord working with them, and confirming the word with signs following. Amen.]]"
+      }
+     ],
+     "notes": {
+      "early": "Heritage mark: Codex Sinaiticus and other early Greek manuscripts do not contain these words."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/mark/16/9-20?t=BSB",
+     "verses": [
+      {
+       "chapter": 16,
+       "verse": 9,
+       "text": "Early on the first day of the week, after Jesus had risen, He appeared first to Mary Magdalene, from whom He had driven out seven demons.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 137,
+         "note": "early",
+         "open": true,
+         "close": false
+        }
+       ],
+       "bracketed": "[[Early on the first day of the week, after Jesus had risen, He appeared first to Mary Magdalene, from whom He had driven out seven demons."
+      },
+      {
+       "chapter": 16,
+       "verse": 10,
+       "text": "She went and told those who had been with Him, who were mourning and weeping.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 77,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "She went and told those who had been with Him, who were mourning and weeping."
+      },
+      {
+       "chapter": 16,
+       "verse": 11,
+       "text": "And when they heard that Jesus was alive and she had seen Him, they did not believe it.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 87,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And when they heard that Jesus was alive and she had seen Him, they did not believe it."
+      },
+      {
+       "chapter": 16,
+       "verse": 12,
+       "text": "After this, Jesus appeared in a different form to two of them as they walked along in the country.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 98,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "After this, Jesus appeared in a different form to two of them as they walked along in the country."
+      },
+      {
+       "chapter": 16,
+       "verse": 13,
+       "text": "And they went back and reported it to the rest, but they did not believe them either.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 85,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And they went back and reported it to the rest, but they did not believe them either."
+      },
+      {
+       "chapter": 16,
+       "verse": 14,
+       "text": "Later, as they were eating, Jesus appeared to the Eleven and rebuked them for their unbelief and hardness of heart, because they did not believe those who had seen Him after He had risen.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 187,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Later, as they were eating, Jesus appeared to the Eleven and rebuked them for their unbelief and hardness of heart, because they did not believe those who had seen Him after He had risen."
+      },
+      {
+       "chapter": 16,
+       "verse": 15,
+       "text": "And He said to them, “Go into all the world and preach the gospel to every creature.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 84,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And He said to them, “Go into all the world and preach the gospel to every creature."
+      },
+      {
+       "chapter": 16,
+       "verse": 16,
+       "text": "Whoever believes and is baptized will be saved, but whoever does not believe will be condemned.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 95,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Whoever believes and is baptized will be saved, but whoever does not believe will be condemned."
+      },
+      {
+       "chapter": 16,
+       "verse": 17,
+       "text": "And these signs will accompany those who believe: In My name they will drive out demons; they will speak in new tongues;",
+       "marks": [
+        {
+         "start": 0,
+         "end": 120,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And these signs will accompany those who believe: In My name they will drive out demons; they will speak in new tongues;"
+      },
+      {
+       "chapter": 16,
+       "verse": 18,
+       "text": "they will pick up snakes with their hands, and if they drink any deadly poison, it will not harm them; they will lay their hands on the sick, and they will be made well.”",
+       "marks": [
+        {
+         "start": 0,
+         "end": 170,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "they will pick up snakes with their hands, and if they drink any deadly poison, it will not harm them; they will lay their hands on the sick, and they will be made well.”"
+      },
+      {
+       "chapter": 16,
+       "verse": 19,
+       "text": "After the Lord Jesus had spoken to them, He was taken up into heaven and sat down at the right hand of God.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 107,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "After the Lord Jesus had spoken to them, He was taken up into heaven and sat down at the right hand of God."
+      },
+      {
+       "chapter": 16,
+       "verse": 20,
+       "text": "And they went out and preached everywhere, and the Lord worked through them, confirming His word by the signs that accompanied it.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 130,
+         "note": "early",
+         "open": false,
+         "close": true
+        }
+       ],
+       "bracketed": "And they went out and preached everywhere, and the Lord worked through them, confirming His word by the signs that accompanied it.]]"
+      }
+     ],
+     "notes": {
+      "early": "Heritage mark: Codex Sinaiticus and other early Greek manuscripts do not contain these words."
+     }
+    }
+   }
+  },
+  "Mark 7:16": {
+   "reference": "Mark 7:16",
+   "book": "Mark",
+   "startChapter": 7,
+   "startVerse": 16,
+   "endChapter": 7,
+   "endVerse": 16,
+   "url": "https://heritage.faith/#/mark/7/16",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/mark/7/16?t=KJV",
+     "verses": [
+      {
+       "chapter": 7,
+       "verse": 16,
+       "text": "If any man have ears to hear, let him hear.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 43,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[If any man have ears to hear, let him hear.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/mark/7/16?t=BSB",
+     "verses": [],
+     "missing": [
+      "7:16"
+     ]
+    }
+   }
+  },
+  "Mark 9:44": {
+   "reference": "Mark 9:44",
+   "book": "Mark",
+   "startChapter": 9,
+   "startVerse": 44,
+   "endChapter": 9,
+   "endVerse": 44,
+   "url": "https://heritage.faith/#/mark/9/44",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/mark/9/44?t=KJV",
+     "verses": [
+      {
+       "chapter": 9,
+       "verse": 44,
+       "text": "Where their worm dieth not, and the fire is not quenched.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 57,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Where their worm dieth not, and the fire is not quenched.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/mark/9/44?t=BSB",
+     "verses": [],
+     "missing": [
+      "9:44"
+     ]
+    }
+   }
+  },
+  "Mark 9:46": {
+   "reference": "Mark 9:46",
+   "book": "Mark",
+   "startChapter": 9,
+   "startVerse": 46,
+   "endChapter": 9,
+   "endVerse": 46,
+   "url": "https://heritage.faith/#/mark/9/46",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/mark/9/46?t=KJV",
+     "verses": [
+      {
+       "chapter": 9,
+       "verse": 46,
+       "text": "Where their worm dieth not, and the fire is not quenched.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 57,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Where their worm dieth not, and the fire is not quenched.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/mark/9/46?t=BSB",
+     "verses": [],
+     "missing": [
+      "9:46"
+     ]
+    }
+   }
+  },
+  "Matthew 17:21": {
+   "reference": "Matthew 17:21",
+   "book": "Matthew",
+   "startChapter": 17,
+   "startVerse": 21,
+   "endChapter": 17,
+   "endVerse": 21,
+   "url": "https://heritage.faith/#/matthew/17/21",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/matthew/17/21?t=KJV",
+     "verses": [
+      {
+       "chapter": 17,
+       "verse": 21,
+       "text": "Howbeit this kind goeth not out but by prayer and fasting.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 58,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Howbeit this kind goeth not out but by prayer and fasting.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/matthew/17/21?t=BSB",
+     "verses": [],
+     "missing": [
+      "17:21"
+     ]
+    }
+   }
+  },
+  "Matthew 18:11": {
+   "reference": "Matthew 18:11",
+   "book": "Matthew",
+   "startChapter": 18,
+   "startVerse": 11,
+   "endChapter": 18,
+   "endVerse": 11,
+   "url": "https://heritage.faith/#/matthew/18/11",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/matthew/18/11?t=KJV",
+     "verses": [
+      {
+       "chapter": 18,
+       "verse": 11,
+       "text": "For the Son of man is come to save that which was lost.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 55,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[For the Son of man is come to save that which was lost.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/matthew/18/11?t=BSB",
+     "verses": [],
+     "missing": [
+      "18:11"
+     ]
+    }
+   }
+  },
+  "Matthew 23:14": {
+   "reference": "Matthew 23:14",
+   "book": "Matthew",
+   "startChapter": 23,
+   "startVerse": 14,
+   "endChapter": 23,
+   "endVerse": 14,
+   "url": "https://heritage.faith/#/matthew/23/14",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/matthew/23/14?t=KJV",
+     "verses": [
+      {
+       "chapter": 23,
+       "verse": 14,
+       "text": "Woe unto you, scribes and Pharisees, hypocrites! for ye devour widows’ houses, and for a pretence make long prayer: therefore ye shall receive the greater damnation.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 165,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Woe unto you, scribes and Pharisees, hypocrites! for ye devour widows’ houses, and for a pretence make long prayer: therefore ye shall receive the greater damnation.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/matthew/23/14?t=BSB",
+     "verses": [],
+     "missing": [
+      "23:14"
+     ]
+    }
+   }
+  },
+  "Psalm 145:13": {
+   "reference": "Psalms 145:13",
+   "book": "Psalms",
+   "startChapter": 145,
+   "startVerse": 13,
+   "endChapter": 145,
+   "endVerse": 13,
+   "url": "https://heritage.faith/#/psalms/145/13",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/psalms/145/13?t=KJV",
+     "verses": [
+      {
+       "chapter": 145,
+       "verse": 13,
+       "text": "Thy kingdom is an everlasting kingdom, and thy dominion endureth throughout all generations."
+      }
+     ]
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/psalms/145/13?t=BSB",
+     "verses": [
+      {
+       "chapter": 145,
+       "verse": 13,
+       "text": "Your kingdom is an everlasting kingdom, and Your dominion endures through all generations. The LORD is faithful in all His words and kind in all His actions."
+      }
+     ]
+    }
+   }
+  },
+  "Psalm 22:16": {
+   "reference": "Psalms 22:16",
+   "book": "Psalms",
+   "startChapter": 22,
+   "startVerse": 16,
+   "endChapter": 22,
+   "endVerse": 16,
+   "url": "https://heritage.faith/#/psalms/22/16",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/psalms/22/16?t=KJV",
+     "verses": [
+      {
+       "chapter": 22,
+       "verse": 16,
+       "text": "For dogs have compassed me: the assembly of the wicked have inclosed me: they pierced my hands and my feet."
+      }
+     ]
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/psalms/22/16?t=BSB",
+     "verses": [
+      {
+       "chapter": 22,
+       "verse": 16,
+       "text": "For dogs surround me; a band of evil men encircles me; they have pierced my hands and feet."
+      }
+     ]
+    }
+   }
+  },
+  "Romans 16:24": {
+   "reference": "Romans 16:24",
+   "book": "Romans",
+   "startChapter": 16,
+   "startVerse": 24,
+   "endChapter": 16,
+   "endVerse": 24,
+   "url": "https://heritage.faith/#/romans/16/24",
+   "texts": {
+    "KJV": {
+     "url": "https://heritage.faith/#/romans/16/24?t=KJV",
+     "verses": [
+      {
+       "chapter": 16,
+       "verse": 24,
+       "text": "The grace of our Lord Jesus Christ be with you all. Amen.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 57,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[The grace of our Lord Jesus Christ be with you all. Amen.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
+     }
+    },
+    "BSB": {
+     "url": "https://heritage.faith/#/romans/16/24?t=BSB",
+     "verses": [],
+     "missing": [
+      "16:24"
+     ]
+    }
+   }
+  }
+ }
+}

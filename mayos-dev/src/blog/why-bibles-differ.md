@@ -13,8 +13,9 @@ topics: [Bible, Heritage]
   - <span class="unconf">not confirmed</span> marks a fact that still needs a primary source.
     Remove a mark only once a primary source confirms it.
   - Hebrew goes in <span class="he">…</span>, Greek in <span class="gr">…</span>.
-  - Verse links: {% bible "Mark 16:9–20" %} opens it on BibleGateway, KJV beside NRSVUE.
-    {% bible "17:21", "Matthew 17:20-21" %} shows "17:21" but opens Matthew 17:20–21.
+  - Verse links: {% bible "Mark 16:9–20" %} links the passage to Heritage (heritage.faith) and
+    shows its KJV and BSB text on hover. {% bible "17:21", "Matthew 17:21" %} shows only "17:21".
+    After adding or changing one, run "npm run verses" (needs the Heritage repo checked out).
   - Hover notes: {% tip "words in the text" %}the note{% endtip %}. Keep the note on one line.
   - Dates use BC and AD.
   - Run "npm run check" before publishing: it guards these rules.
@@ -34,7 +35,7 @@ Verse numbers shift as well. The Hebrew and the Russian Synodal count a psalm's 
 
 ### Where do the "extra" New Testament verses in the KJV and Synodal come from?
 
-They translate the **Textus Receptus**, Greek editions printed from 1516 on from a few late manuscripts. Modern critical editions weigh much older manuscripts and leave out, or bracket, {% tip "about 16 verses found only in the later ones" %}Matthew {% bible "17:21", "Matthew 17:20-21" %}, {% bible "18:11", "Matthew 18:10-11" %}, {% bible "23:14", "Matthew 23:13-14" %}; Mark {% bible "7:16", "Mark 7:15-16" %}, {% bible "9:44", "Mark 9:43-44" %}, {% bible "9:46", "Mark 9:45-46" %}, {% bible "11:26", "Mark 11:25-26" %}, {% bible "15:28", "Mark 15:27-28" %}; Luke {% bible "17:36", "Luke 17:35-36" %}, {% bible "23:17", "Luke 23:16-17" %}; John {% bible "5:4", "John 5:3-4" %}; Acts {% bible "8:37", "Acts 8:36-37" %}, {% bible "15:34", "Acts 15:33-34" %}, {% bible "24:7", "Acts 24:6-8" %}, {% bible "28:29", "Acts 28:28-29" %}; Romans {% bible "16:24", "Romans 16:23-24" %}. Each link shows the KJV beside the NRSVUE.{% endtip %}. They also drop the "heavenly witnesses" wording in {% bible "1 John 5:7–8" %}. {% bible "Mark 16:9–20" %} and {% bible "John 7:53–8:11" %} stay in most modern Bibles, marked as missing from the oldest manuscripts.
+They translate the **Textus Receptus**, Greek editions printed from 1516 on from a few late manuscripts. Modern critical editions weigh much older manuscripts and leave out, or bracket, {% tip "about 16 verses found only in the later ones" %}Matthew {% bible "17:21", "Matthew 17:21" %}, {% bible "18:11", "Matthew 18:11" %}, {% bible "23:14", "Matthew 23:14" %}; Mark {% bible "7:16", "Mark 7:16" %}, {% bible "9:44", "Mark 9:44" %}, {% bible "9:46", "Mark 9:46" %}, {% bible "11:26", "Mark 11:26" %}, {% bible "15:28", "Mark 15:28" %}; Luke {% bible "17:36", "Luke 17:36" %}, {% bible "23:17", "Luke 23:17" %}; John {% bible "5:4", "John 5:4" %}; Acts {% bible "8:37", "Acts 8:37" %}, {% bible "15:34", "Acts 15:34" %}, {% bible "24:7", "Acts 24:7" %}, {% bible "28:29", "Acts 28:29" %}; Romans {% bible "16:24", "Romans 16:24" %}. Each link opens the verse in Heritage.{% endtip %}. They also drop the "heavenly witnesses" wording in {% bible "1 John 5:7–8" %}. {% bible "Mark 16:9–20" %} and {% bible "John 7:53–8:11" %} stay in most modern Bibles, marked as missing from the oldest manuscripts.
 
 ### And in the Old Testament?
 

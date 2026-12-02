@@ -33,10 +33,11 @@ Development preview: http://localhost:8086. Build output: `_site/`.
   ---
   ```
 
-  The post appears at `/blog/<address>/`. Layout, reading time and the blog list are automatic. `kicker:` adds a small line above the title. In posts, `{% bible "Mark 16:9–20" %}` links a verse to BibleGateway (KJV beside NRSVUE) and `{% tip "words" %}note{% endtip %}` adds a note that shows on hover and stays open on click or tap. See `why-bibles-differ.md` for these, tables, licence labels and "not confirmed" marks.
+  The post appears at `/blog/<address>/`. Layout, reading time and the blog list are automatic. `kicker:` adds a small line above the title. In posts, `{% bible "Mark 16:9–20" %}` links a passage to Heritage Study Bible (heritage.faith) and shows its KJV and BSB text in a card on hover, and `{% tip "words" %}note{% endtip %}` adds a note that shows on hover and stays open on click or tap. See `why-bibles-differ.md` for these, tables, licence labels and "not confirmed" marks.
 - `src/_includes/`: the page frame (`base.njk`), post layout (`post.njk`) and post list.
 - `src/assets/site.css`: all styling, with the colours at the top.
 - `src/assets/site.js`: tab switching and the blog search (full text loads from `/blog/search.json` on first use).
+- `src/_data/heritageVerses.json`: the verse text behind `{% bible %}` links, exported from Heritage. After adding or changing a reference, run `npm run verses`; it reads `~/GitHub/heritage_study_bible` (or `HERITAGE_DIR`) and needs that checkout's `scripts/export-verses.mjs`. The build itself does not need Heritage, and stops with a message if a reference is missing.
 - `src/evidence/`: the public supporting edition of the benchmark post, copied unchanged during builds.
 
 `npm run check` checks every local link, that each tab page carries all three tabs and opens on its own, that posts are standalone pages, and the house rules for the Bible sources post (BC/AD dates; no Khomenko, Turkoniak or Open Word Bible). It also prints how many "not confirmed" marks remain; remove one only when a primary source confirms it.

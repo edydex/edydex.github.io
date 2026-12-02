@@ -150,3 +150,63 @@
     }
   });
 })();
+
+// --- Verse cards --------------------------------------------------------------
+// Verse links ({% bible %} in posts) carry their KJV and BSB text, exported from
+// Heritage when the site is built. Hovering one, or reaching it with the keyboard,
+// shows the text in a small card; the link itself opens the passage in Heritage.
+// On touch screens a tap simply follows the link.
+(() => {
+  const links = [...document.querySelectorAll('a[data-ref]')];
+  if (!links.length) return;
+  const card = document.createElement('div');
+  card.className = 'verse-card';
+  card.id = 'verse-card';
+  card.setAttribute('role', 'tooltip');
+  card.hidden = true;
+  document.body.append(card);
+  const paragraph = (className, ...parts) => {
+    const p = document.createElement('p');
+    p.className = className;
+    p.append(...parts);
+    return p;
+  };
+  const version = (name, text) => {
+    const label = document.createElement('b');
+    label.textContent = name;
+    return paragraph('verse-card-text', label, ' ', text || 'Not in this translation.');
+  };
+  let timer;
+  const show = link => {
+    card.replaceChildren(
+      paragraph('verse-card-ref', link.dataset.ref),
+      version('KJV', link.dataset.kjv),
+      version('BSB', link.dataset.bsb),
+      ...(link.dataset.note ? [paragraph('verse-card-small', link.dataset.note)] : []),
+      paragraph('verse-card-small', 'Heritage Study Bible · public domain · click to open'),
+    );
+    card.hidden = false;
+    const box = link.getBoundingClientRect();
+    const left = Math.min(Math.max(8, box.left), innerWidth - card.offsetWidth - 8);
+    const below = box.bottom + 8 + card.offsetHeight <= innerHeight;
+    card.style.left = `${left}px`;
+    card.style.top = `${below ? box.bottom + 8 : Math.max(8, box.top - card.offsetHeight - 8)}px`;
+    link.setAttribute('aria-describedby', card.id);
+  };
+  const hide = () => {
+    clearTimeout(timer);
+    card.hidden = true;
+    for (const link of links) link.removeAttribute('aria-describedby');
+  };
+  const canHover = matchMedia('(hover: hover)').matches;
+  for (const link of links) {
+    if (canHover) {
+      link.addEventListener('mouseenter', () => { clearTimeout(timer); timer = setTimeout(() => show(link), 200); });
+      link.addEventListener('mouseleave', hide);
+    }
+    link.addEventListener('focus', () => { if (link.matches(':focus-visible')) show(link); });
+    link.addEventListener('blur', hide);
+  }
+  addEventListener('keydown', event => { if (event.key === 'Escape') hide(); });
+  addEventListener('scroll', hide, {passive: true});
+})();

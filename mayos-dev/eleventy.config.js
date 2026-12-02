@@ -22,11 +22,21 @@ export default function (config) {
   config.addFilter('absolute', path => new URL(path,'https://mayos.dev').href);
   config.addFilter('json', data => JSON.stringify(data));
 
-  // Posts: {% bible "Mark 16:9–20" %} links a reference to BibleGateway, KJV beside NRSVUE.
-  // A second argument changes what is opened: {% bible "17:21", "Matthew 17:20-21" %}.
-  const escapeHtml = text => String(text).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-  config.addShortcode('bible', (label, passage = label) =>
-    `<a href="https://www.biblegateway.com/passage/?search=${encodeURIComponent(passage.replace(/–/g,'-'))}&amp;version=KJV;NRSVUE">${escapeHtml(label)}</a>`);
+  // Posts: {% bible "Mark 16:9–20" %} links a passage to Heritage Study Bible and carries its
+  // KJV and BSB text for the hover card (assets/site.js). A second argument sets the passage
+  // when the visible words are shorter: {% bible "17:21", "Matthew 17:21" %}.
+  // The text comes from src/_data/heritageVerses.json; run "npm run verses" after adding a reference.
+  const escapeHtml = text => String(text).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  const versesFile = new URL('./src/_data/heritageVerses.json', import.meta.url);
+  const shorten = (text, max = 200) => text.length <= max ? text : `${text.slice(0, text.lastIndexOf(' ', max))} …`;
+  const cardText = entry => entry && entry.verses.length ? shorten(entry.verses.map(verse => verse.bracketed || verse.text).join(' ')) : '';
+  config.addShortcode('bible', (label, passage = label) => {
+    const found = JSON.parse(readFileSync(versesFile, 'utf8')).passages[passage];
+    if (!found) throw new Error(`"${passage}" is not in src/_data/heritageVerses.json. Run "npm run verses".`);
+    const {KJV, BSB} = found.texts;
+    const note = Object.values({...KJV.notes, ...BSB.notes})[0] || '';
+    return `<a href="${found.url}" data-ref="${escapeHtml(found.reference)}" data-kjv="${escapeHtml(cardText(KJV))}" data-bsb="${escapeHtml(cardText(BSB))}"${note ? ` data-note="${escapeHtml(note)}"` : ''}>${escapeHtml(label)}</a>`;
+  });
   // Posts: {% tip "words in the text" %}note shown on hover, kept open on click{% endtip %}
   let tips = 0;
   config.addPairedShortcode('tip', (note, label) => {

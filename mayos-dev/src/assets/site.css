@@ -171,6 +171,13 @@ main { display: block; flex: 1; padding: 48px 0 64px; outline: none; }
 .tip.open .tip-box { display: block; }
 @media (hover: hover) { .tip:hover .tip-box { display: block; } }
 
+/* Verse cards: the KJV and BSB text shown when hovering a verse link (assets/site.js). */
+.verse-card { position: fixed; z-index: 10; width: min(400px, calc(100vw - 16px)); padding: 12px 14px 4px; border: 1px solid var(--rule); background: var(--box); color: var(--ink); font: 14px/1.5 var(--mono); }
+.verse-card p { margin: 0 0 8px; }
+.verse-card-ref { font-weight: 700; }
+.verse-card-text b { margin-right: 4px; }
+.verse-card-small { color: var(--soft); font-size: 12px; }
+
 /* Licence labels and "not confirmed" marks (Bible sources post). */
 .lic { display: inline-block; padding: 0 6px; border: 1px solid var(--ink); font-size: .87em; line-height: 1.5; white-space: nowrap; }
 .lic.pd { background: var(--ink); color: var(--bg); }
@@ -254,7 +261,7 @@ main { display: block; flex: 1; padding: 48px 0 64px; outline: none; }
 
 @media print {
   body { background: #fff; color: #000; }
-  .tabs, .back, .search, .topics, .skip-link, .site-footer { display: none; }
+  .tabs, .back, .search, .topics, .skip-link, .site-footer, .verse-card { display: none; }
   .tip-box { display: inline; position: static; border: 0; padding: 0; background: none; }
   .tip-box::before { content: " ("; position: static; }
   .tip-box::after { content: ")"; }
