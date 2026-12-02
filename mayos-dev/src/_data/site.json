@@ -5,5 +5,10 @@
   "email": "oles@mayo.onl",
   "github": "https://github.com/edydex",
   "linkedin": "https://www.linkedin.com/in/oles-maiovskyi/",
-  "instagram": "https://www.instagram.com/oles.mayo/"
+  "instagram": "https://www.instagram.com/oles.mayo/",
+  "tabs": [
+    { "id": "projects", "label": "Projects", "url": "/projects/" },
+    { "id": "about", "label": "About Me", "url": "/" },
+    { "id": "blog", "label": "Blog", "url": "/blog/" }
+  ]
 }
