@@ -4,6 +4,7 @@ description: 'Where the "extra" verses come from, why Psalms are numbered differ
 kicker: Heritage Study Bible notes
 date: 2026-12-01
 topics: [Bible, Heritage]
+verseCards: [BSB]
 ---
 {#-
   How to edit this post (this note is not published)
@@ -14,7 +15,7 @@ topics: [Bible, Heritage]
     Remove a mark only once a primary source confirms it.
   - Hebrew goes in <span class="he">…</span>, Greek in <span class="gr">…</span>.
   - Verse links: {% bible "Mark 16:9–20" %} links the passage to Heritage (heritage.faith) and
-    shows its KJV and BSB text on hover. {% bible "17:21", "Matthew 17:21" %} shows only "17:21".
+    shows its text on hover (translations: verseCards above). {% bible "17:21", "Matthew 17:21" %} shows only "17:21".
     After adding or changing one, run "npm run verses" (needs the Heritage repo checked out).
   - Hover notes: {% tip "words in the text" %}the note{% endtip %}. Keep the note on one line.
   - Dates use BC and AD.

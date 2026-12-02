@@ -152,7 +152,7 @@
 })();
 
 // --- Verse cards --------------------------------------------------------------
-// Verse links ({% bible %} in posts) carry their KJV and BSB text, exported from
+// Verse links ({% bible %} in posts) carry their text, exported from
 // Heritage when the site is built. Hovering one, or reaching it with the keyboard,
 // shows the text in a small card; the link itself opens the passage in Heritage.
 // On touch screens a tap simply follows the link.
@@ -180,8 +180,7 @@
   const show = link => {
     card.replaceChildren(
       paragraph('verse-card-ref', link.dataset.ref),
-      version('KJV', link.dataset.kjv),
-      version('BSB', link.dataset.bsb),
+      ...JSON.parse(link.dataset.verses).map(row => version(row.t, row.text)),
       ...(link.dataset.note ? [paragraph('verse-card-small', link.dataset.note)] : []),
       paragraph('verse-card-small', 'Heritage Study Bible · public domain · click to open'),
     );

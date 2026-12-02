@@ -4,6 +4,14 @@
  "sourceUrl": "https://heritage.faith",
  "numbering": "Verse numbers follow the English (KJV/BSB) numbering.",
  "translations": {
+  "BSB": {
+   "abbr": "BSB",
+   "name": "Berean Standard Bible",
+   "language": "en",
+   "license": "Public Domain (CC0)",
+   "credit": "Berean Standard Bible. Public Domain (CC0).",
+   "newTestamentSource": "Critical-text tradition"
+  },
   "KJV": {
    "abbr": "KJV",
    "name": "King James Version",
@@ -12,13 +20,21 @@
    "credit": "King James Version. Public Domain.",
    "newTestamentSource": "Textus Receptus"
   },
-  "BSB": {
-   "abbr": "BSB",
-   "name": "Berean Standard Bible",
-   "language": "en",
-   "license": "Public Domain (CC0)",
-   "credit": "Berean Standard Bible. Public Domain (CC0).",
-   "newTestamentSource": "Critical-text tradition"
+  "SYNO-W": {
+   "abbr": "SYNO-W",
+   "name": "Russian Synodal (Western Aligned)",
+   "language": "ru",
+   "license": "Public Domain",
+   "credit": "Russian Synodal (russyn) from eBible.org, remapped to western versification.",
+   "newTestamentSource": "Textus Receptus readings (exact edition unconfirmed)"
+  },
+  "UKRK": {
+   "abbr": "UKRK-R",
+   "name": "Ukrainian Kulish/Pulyui (Revised)",
+   "language": "uk",
+   "license": "Public Domain",
+   "credit": "Based on eBible.org’s ukr1871 edition, credited to Kulish, Nechui-Levytsky and Pulyui. Heritage modernizes selected uses of ї in the reader.",
+   "newTestamentSource": "Textus Receptus readings (exact edition unconfirmed)"
   }
  },
  "passages": {
@@ -31,6 +47,21 @@
    "endVerse": 8,
    "url": "https://heritage.faith/#/1-john/5/7-8",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/1-john/5/7-8?t=BSB",
+     "verses": [
+      {
+       "chapter": 5,
+       "verse": 7,
+       "text": "For there are three that testify:"
+      },
+      {
+       "chapter": 5,
+       "verse": 8,
+       "text": "the Spirit, the water, and the blood—and these three are in agreement."
+      }
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/1-john/5/7-8?t=KJV",
      "verses": [
@@ -69,20 +100,81 @@
       "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/1-john/5/7-8?t=BSB",
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/1-john/5/7-8?t=SYNO-W",
      "verses": [
       {
        "chapter": 5,
        "verse": 7,
-       "text": "For there are three that testify:"
+       "text": "Ибо три свидетельствуют на небе: Отец, Слово и Святый Дух; и Сии три суть едино.",
+       "marks": [
+        {
+         "start": 24,
+         "end": 80,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "Ибо три свидетельствуют [[на небе: Отец, Слово и Святый Дух; и Сии три суть едино.]]"
       },
       {
        "chapter": 5,
        "verse": 8,
-       "text": "the Spirit, the water, and the blood—and these three are in agreement."
+       "text": "И три свидетельствуют на земле: Дух, вода и Кровь; и сии три об одном.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 31,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[И три свидетельствуют на земле:]] Дух, вода и Кровь; и сии три об одном."
       }
-     ]
+     ],
+     "notes": {
+      "absent": "Проверенное разночтение: эти слова есть в Синодальном переводе и отсутствуют в греческом издании Нестле 1904."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/1-john/5/7-8?t=UKRK",
+     "verses": [
+      {
+       "chapter": 5,
+       "verse": 7,
+       "text": "Бо три їх, що сьвідкують на небі: Отець, Слово і сьвятий Дух; і сі три — одно.",
+       "marks": [
+        {
+         "start": 25,
+         "end": 78,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "Бо три їх, що сьвідкують [[на небі: Отець, Слово і сьвятий Дух; і сі три — одно.]]"
+      },
+      {
+       "chapter": 5,
+       "verse": 8,
+       "text": "І троє їх, що сьвідкують на землі: дух і вода і кров; і сі троє — одно.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 34,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[І троє їх, що сьвідкують на землі:]] дух і вода і кров; і сі троє — одно."
+      }
+     ],
+     "notes": {
+      "absent": "Ці слова є в перекладі Куліша й Пулюя. У грецькому виданні Нестле 1904 року вони відсутні."
+     }
     }
    }
   },
@@ -95,6 +187,16 @@
    "endVerse": 27,
    "url": "https://heritage.faith/#/1-samuel/10/27",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/1-samuel/10/27?t=BSB",
+     "verses": [
+      {
+       "chapter": 10,
+       "verse": 27,
+       "text": "But some worthless men said, “How can this man save us?” So they despised him and brought him no gifts; but Saul remained silent about it."
+      }
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/1-samuel/10/27?t=KJV",
      "verses": [
@@ -105,13 +207,23 @@
       }
      ]
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/1-samuel/10/27?t=BSB",
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/1-samuel/10/27?t=SYNO-W",
      "verses": [
       {
        "chapter": 10,
        "verse": 27,
-       "text": "But some worthless men said, “How can this man save us?” So they despised him and brought him no gifts; but Saul remained silent about it."
+       "text": "А негодные люди говорили: ему ли спасать нас? И презрели его и не поднесли ему даров; но он как бы не замечал того."
+      }
+     ]
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/1-samuel/10/27?t=UKRK",
+     "verses": [
+      {
+       "chapter": 10,
+       "verse": 27,
+       "text": "Деякі негідники мовляли: Чи сьому то спасати нас? і нехтували ним, і не принесли йому ніякого гостинця. Але він наче б не замічав того."
       }
      ]
     }
@@ -126,6 +238,21 @@
    "endVerse": 1,
    "url": "https://heritage.faith/#/1-samuel/10/27-11:1",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/1-samuel/10/27-11:1?t=BSB",
+     "verses": [
+      {
+       "chapter": 10,
+       "verse": 27,
+       "text": "But some worthless men said, “How can this man save us?” So they despised him and brought him no gifts; but Saul remained silent about it."
+      },
+      {
+       "chapter": 11,
+       "verse": 1,
+       "text": "Soon Nahash the Ammonite came up and laid siege to Jabesh-gilead. All the men of Jabesh said to him, “Make a treaty with us, and we will serve you.”"
+      }
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/1-samuel/10/27-11:1?t=KJV",
      "verses": [
@@ -141,18 +268,33 @@
       }
      ]
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/1-samuel/10/27-11:1?t=BSB",
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/1-samuel/10/27-11:1?t=SYNO-W",
      "verses": [
       {
        "chapter": 10,
        "verse": 27,
-       "text": "But some worthless men said, “How can this man save us?” So they despised him and brought him no gifts; but Saul remained silent about it."
+       "text": "А негодные люди говорили: ему ли спасать нас? И презрели его и не поднесли ему даров; но он как бы не замечал того."
       },
       {
        "chapter": 11,
        "verse": 1,
-       "text": "Soon Nahash the Ammonite came up and laid siege to Jabesh-gilead. All the men of Jabesh said to him, “Make a treaty with us, and we will serve you.”"
+       "text": "И было спустя около месяца, пришел Наас Аммонитянин и осадил Иавис Галаадский. И сказали все жители Иависа Наасу: заключи с нами союз, и мы будем служить тебе."
+      }
+     ]
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/1-samuel/10/27-11:1?t=UKRK",
+     "verses": [
+      {
+       "chapter": 10,
+       "verse": 27,
+       "text": "Деякі негідники мовляли: Чи сьому то спасати нас? і нехтували ним, і не принесли йому ніякого гостинця. Але він наче б не замічав того."
+      },
+      {
+       "chapter": 11,
+       "verse": 1,
+       "text": "Як уплило з місяць, наступив Аммоній Наас та й обліг Явис у Галааді. І послали всі городяне Явиські сказати Наасові: Учини вмову з нами, дак піддамось тобі."
       }
      ]
     }
@@ -167,6 +309,16 @@
    "endVerse": 4,
    "url": "https://heritage.faith/#/1-samuel/17/4",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/1-samuel/17/4?t=BSB",
+     "verses": [
+      {
+       "chapter": 17,
+       "verse": 4,
+       "text": "Then a champion named Goliath, who was from Gath, came out from the Philistine camp. He was six cubits and a span in height,"
+      }
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/1-samuel/17/4?t=KJV",
      "verses": [
@@ -178,13 +330,23 @@
       }
      ]
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/1-samuel/17/4?t=BSB",
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/1-samuel/17/4?t=SYNO-W",
      "verses": [
       {
        "chapter": 17,
        "verse": 4,
-       "text": "Then a champion named Goliath, who was from Gath, came out from the Philistine camp. He was six cubits and a span in height,"
+       "text": "И выступил из стана Филистимского единоборец, по имени Голиаф, из Гефа; ростом он - шести локтей и пяди."
+      }
+     ]
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/1-samuel/17/4?t=UKRK",
+     "verses": [
+      {
+       "chapter": 17,
+       "verse": 4,
+       "text": "І виступив із табору Филистійського одноборець, на ймя Голіят, із Гета, ростом шістьох локот з пяддю,"
       }
      ]
     }
@@ -199,6 +361,13 @@
    "endVerse": 34,
    "url": "https://heritage.faith/#/acts/15/34",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/acts/15/34?t=BSB",
+     "verses": [],
+     "missing": [
+      "15:34"
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/acts/15/34?t=KJV",
      "verses": [
@@ -222,12 +391,51 @@
       "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/acts/15/34?t=BSB",
-     "verses": [],
-     "missing": [
-      "15:34"
-     ]
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/acts/15/34?t=SYNO-W",
+     "verses": [
+      {
+       "chapter": 15,
+       "verse": 34,
+       "text": "Но Силе рассудилось остаться там. А Иуда возвратился в Иерусалим.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 65,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Но Силе рассудилось остаться там. А Иуда возвратился в Иерусалим.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Проверенное разночтение: эти слова есть в Синодальном переводе и отсутствуют в греческом издании Нестле 1904."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/acts/15/34?t=UKRK",
+     "verses": [
+      {
+       "chapter": 15,
+       "verse": 34,
+       "text": "Зволив же Сила зостатись там.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 29,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Зволив же Сила зостатись там.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Ці слова є в перекладі Куліша й Пулюя. У грецькому виданні Нестле 1904 року вони відсутні."
+     }
     }
    }
   },
@@ -240,6 +448,13 @@
    "endVerse": 7,
    "url": "https://heritage.faith/#/acts/24/7",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/acts/24/7?t=BSB",
+     "verses": [],
+     "missing": [
+      "24:7"
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/acts/24/7?t=KJV",
      "verses": [
@@ -263,12 +478,51 @@
       "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/acts/24/7?t=BSB",
-     "verses": [],
-     "missing": [
-      "24:7"
-     ]
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/acts/24/7?t=SYNO-W",
+     "verses": [
+      {
+       "chapter": 24,
+       "verse": 7,
+       "text": "Но тысяченачальник Лисий, придя, с великим насилием взял его из рук наших и послал к тебе,",
+       "marks": [
+        {
+         "start": 0,
+         "end": 90,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Но тысяченачальник Лисий, придя, с великим насилием взял его из рук наших и послал к тебе,]]"
+      }
+     ],
+     "notes": {
+      "absent": "Проверенное разночтение: эти слова есть в Синодальном переводе и отсутствуют в греческом издании Нестле 1904."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/acts/24/7?t=UKRK",
+     "verses": [
+      {
+       "chapter": 24,
+       "verse": 7,
+       "text": "Пристигши ж Лизия тисячник, з великим насильством узяв його з наших рук,",
+       "marks": [
+        {
+         "start": 0,
+         "end": 72,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Пристигши ж Лизия тисячник, з великим насильством узяв його з наших рук,]]"
+      }
+     ],
+     "notes": {
+      "absent": "Ці слова є в перекладі Куліша й Пулюя. У грецькому виданні Нестле 1904 року вони відсутні."
+     }
     }
    }
   },
@@ -281,6 +535,13 @@
    "endVerse": 29,
    "url": "https://heritage.faith/#/acts/28/29",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/acts/28/29?t=BSB",
+     "verses": [],
+     "missing": [
+      "28:29"
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/acts/28/29?t=KJV",
      "verses": [
@@ -304,12 +565,51 @@
       "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/acts/28/29?t=BSB",
-     "verses": [],
-     "missing": [
-      "28:29"
-     ]
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/acts/28/29?t=SYNO-W",
+     "verses": [
+      {
+       "chapter": 28,
+       "verse": 29,
+       "text": "Когда он сказал это, Иудеи ушли, много споря между собою.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 57,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Когда он сказал это, Иудеи ушли, много споря между собою.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Проверенное разночтение: эти слова есть в Синодальном переводе и отсутствуют в греческом издании Нестле 1904."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/acts/28/29?t=UKRK",
+     "verses": [
+      {
+       "chapter": 28,
+       "verse": 29,
+       "text": "І, як промовив сі слова, пійшли Жиди, маючи велике змаганнє між собою.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 70,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[І, як промовив сі слова, пійшли Жиди, маючи велике змаганнє між собою.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Ці слова є в перекладі Куліша й Пулюя. У грецькому виданні Нестле 1904 року вони відсутні."
+     }
     }
    }
   },
@@ -322,6 +622,13 @@
    "endVerse": 37,
    "url": "https://heritage.faith/#/acts/8/37",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/acts/8/37?t=BSB",
+     "verses": [],
+     "missing": [
+      "8:37"
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/acts/8/37?t=KJV",
      "verses": [
@@ -345,12 +652,51 @@
       "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/acts/8/37?t=BSB",
-     "verses": [],
-     "missing": [
-      "8:37"
-     ]
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/acts/8/37?t=SYNO-W",
+     "verses": [
+      {
+       "chapter": 8,
+       "verse": 37,
+       "text": "Филипп же сказал ему: если веруешь от всего сердца, можно. Он сказал в ответ: верую, что Иисус Христос есть Сын Божий.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 118,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Филипп же сказал ему: если веруешь от всего сердца, можно. Он сказал в ответ: верую, что Иисус Христос есть Сын Божий.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Проверенное разночтение: эти слова есть в Синодальном переводе и отсутствуют в греческом издании Нестле 1904."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/acts/8/37?t=UKRK",
+     "verses": [
+      {
+       "chapter": 8,
+       "verse": 37,
+       "text": "Рече ж Филип: Коли віруєш усім серцем, то можна. Озвавши ся ж, каже: Вірую, що Син Божий Ісус Христос.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 102,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Рече ж Филип: Коли віруєш усім серцем, то можна. Озвавши ся ж, каже: Вірую, що Син Божий Ісус Христос.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Ці слова є в перекладі Куліша й Пулюя. У грецькому виданні Нестле 1904 року вони відсутні."
+     }
     }
    }
   },
@@ -363,6 +709,16 @@
    "endVerse": 43,
    "url": "https://heritage.faith/#/deuteronomy/32/43",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/deuteronomy/32/43?t=BSB",
+     "verses": [
+      {
+       "chapter": 32,
+       "verse": 43,
+       "text": "Rejoice, O heavens, with Him, and let all God’s angels worship Him. Rejoice, O nations, with His people; for He will avenge the blood of His children. He will take vengeance on His adversaries and repay those who hate Him; He will cleanse His land and His people."
+      }
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/deuteronomy/32/43?t=KJV",
      "verses": [
@@ -373,15 +729,26 @@
       }
      ]
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/deuteronomy/32/43?t=BSB",
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/deuteronomy/32/43?t=SYNO-W",
      "verses": [
       {
        "chapter": 32,
        "verse": 43,
-       "text": "Rejoice, O heavens, with Him, and let all God’s angels worship Him. Rejoice, O nations, with His people; for He will avenge the blood of His children. He will take vengeance on His adversaries and repay those who hate Him; He will cleanse His land and His people."
+       "text": "Веселитесь, небеса, вместе с Ним, и поклонитесь Ему, все Ангелы Божии. Веселитесь, язычники, с народом Его и да укрепятся все сыны Божии! ибо Он отмстит за кровь рабов Своих, и воздаст мщение врагам Своим, и ненавидящим Его воздаст, и очистит Господь землю Свою и народ Свой!"
       }
      ]
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/deuteronomy/32/43?t=UKRK",
+     "verses": [
+      {
+       "chapter": 32,
+       "verse": 43,
+       "text": "Веселітесь, народи, з його народом! Він бо помстить кров рабів своїх, відомстить ворогам своїм, а землі своїй, народові свому, простить."
+      }
+     ],
+     "numberingDiffers": true
     }
    }
   },
@@ -394,6 +761,16 @@
    "endVerse": 8,
    "url": "https://heritage.faith/#/deuteronomy/32/8",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/deuteronomy/32/8?t=BSB",
+     "verses": [
+      {
+       "chapter": 32,
+       "verse": 8,
+       "text": "When the Most High gave the nations their inheritance, when He divided the sons of man, He set the boundaries of the peoples according to the number of the sons of God."
+      }
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/deuteronomy/32/8?t=KJV",
      "verses": [
@@ -404,15 +781,26 @@
       }
      ]
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/deuteronomy/32/8?t=BSB",
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/deuteronomy/32/8?t=SYNO-W",
      "verses": [
       {
        "chapter": 32,
        "verse": 8,
-       "text": "When the Most High gave the nations their inheritance, when He divided the sons of man, He set the boundaries of the peoples according to the number of the sons of God."
+       "text": "Когда Всевышний давал уделы народам и расселял сынов человеческих, тогда поставил пределы народов по числу сынов Израилевых;"
       }
      ]
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/deuteronomy/32/8?t=UKRK",
+     "verses": [
+      {
+       "chapter": 32,
+       "verse": 8,
+       "text": "Як Всевишній наділяв насліддє народам, як розділював синів людських, тоді визначив гряниці по лічбі синів Ізраїля."
+      }
+     ],
+     "numberingDiffers": true
     }
    }
   },
@@ -425,6 +813,16 @@
    "endVerse": 5,
    "url": "https://heritage.faith/#/exodus/1/5",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/exodus/1/5?t=BSB",
+     "verses": [
+      {
+       "chapter": 1,
+       "verse": 5,
+       "text": "The descendants of Jacob numbered seventy in all, including Joseph, who was already in Egypt."
+      }
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/exodus/1/5?t=KJV",
      "verses": [
@@ -435,13 +833,23 @@
       }
      ]
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/exodus/1/5?t=BSB",
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/exodus/1/5?t=SYNO-W",
      "verses": [
       {
        "chapter": 1,
        "verse": 5,
-       "text": "The descendants of Jacob numbered seventy in all, including Joseph, who was already in Egypt."
+       "text": "Всех же душ, происшедших от чресл Иакова, было семьдесят пять, а Иосиф был уже в Египте."
+      }
+     ]
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/exodus/1/5?t=UKRK",
+     "verses": [
+      {
+       "chapter": 1,
+       "verse": 5,
+       "text": "Було ж усіх душ, що повиходили з чересел Яковових, сімдесять душ. Йосиф же був в Египті."
       }
      ]
     }
@@ -456,6 +864,16 @@
    "endVerse": 8,
    "url": "https://heritage.faith/#/genesis/4/8",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/genesis/4/8?t=BSB",
+     "verses": [
+      {
+       "chapter": 4,
+       "verse": 8,
+       "text": "Then Cain said to his brother Abel, “Let us go out to the field.” And while they were in the field, Cain rose up against his brother Abel and killed him."
+      }
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/genesis/4/8?t=KJV",
      "verses": [
@@ -466,13 +884,23 @@
       }
      ]
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/genesis/4/8?t=BSB",
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/genesis/4/8?t=SYNO-W",
      "verses": [
       {
        "chapter": 4,
        "verse": 8,
-       "text": "Then Cain said to his brother Abel, “Let us go out to the field.” And while they were in the field, Cain rose up against his brother Abel and killed him."
+       "text": "И сказал Каин Авелю, брату своему. И когда они были в поле, восстал Каин на Авеля, брата своего, и убил его."
+      }
+     ]
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/genesis/4/8?t=UKRK",
+     "verses": [
+      {
+       "chapter": 4,
+       "verse": 8,
+       "text": "Озветься ж Каїн до Абеля, брата свого: Ходімо в поле. І як були вони в полі, напав Каїн на брата свого Абеля та й убив його."
       }
      ]
     }
@@ -487,6 +915,16 @@
    "endVerse": 11,
    "url": "https://heritage.faith/#/isaiah/53/11",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/isaiah/53/11?t=BSB",
+     "verses": [
+      {
+       "chapter": 53,
+       "verse": 11,
+       "text": "After the anguish of His soul, He will see the light of life and be satisfied. By His knowledge My righteous Servant will justify many, and He will bear their iniquities."
+      }
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/isaiah/53/11?t=KJV",
      "verses": [
@@ -497,13 +935,23 @@
       }
      ]
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/isaiah/53/11?t=BSB",
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/isaiah/53/11?t=SYNO-W",
      "verses": [
       {
        "chapter": 53,
        "verse": 11,
-       "text": "After the anguish of His soul, He will see the light of life and be satisfied. By His knowledge My righteous Servant will justify many, and He will bear their iniquities."
+       "text": "На подвиг души Своей Он будет смотреть с довольством; чрез познание Его Он, Праведник, Раб Мой, оправдает многих и грехи их на Себе понесет."
+      }
+     ]
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/isaiah/53/11?t=UKRK",
+     "verses": [
+      {
+       "chapter": 53,
+       "verse": 11,
+       "text": "Вдоволений споглядати ме він на працю життя свого, а ведучи до пізнання його (Бога), він, праведник, слуга мій, оправдає многих, гріхи ж їх понесе на собі."
       }
      ]
     }
@@ -518,6 +966,13 @@
    "endVerse": 4,
    "url": "https://heritage.faith/#/john/5/4",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/john/5/4?t=BSB",
+     "verses": [],
+     "missing": [
+      "5:4"
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/john/5/4?t=KJV",
      "verses": [
@@ -541,12 +996,51 @@
       "early": "Heritage mark: Codex Sinaiticus and other early Greek manuscripts do not contain these words."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/john/5/4?t=BSB",
-     "verses": [],
-     "missing": [
-      "5:4"
-     ]
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/john/5/4?t=SYNO-W",
+     "verses": [
+      {
+       "chapter": 5,
+       "verse": 4,
+       "text": "ибо Ангел Господень по временам сходил в купальню и возмущал воду, и кто первый входил в нее по возмущении воды, тот выздоравливал, какою бы ни был одержим болезнью.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 165,
+         "note": "early",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[ибо Ангел Господень по временам сходил в купальню и возмущал воду, и кто первый входил в нее по возмущении воды, тот выздоравливал, какою бы ни был одержим болезнью.]]"
+      }
+     ],
+     "notes": {
+      "early": "Пометка Heritage: этих слов нет в Синайском кодексе и других древних греческих рукописях."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/john/5/4?t=UKRK",
+     "verses": [
+      {
+       "chapter": 5,
+       "verse": 4,
+       "text": "Ангел бо певного часу спускавсь у купіль і збивав воду: хто ж первий улазив після збивання води, одужував, якою б ні мучив ся болестю.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 134,
+         "note": "early",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Ангел бо певного часу спускавсь у купіль і збивав воду: хто ж первий улазив після збивання води, одужував, якою б ні мучив ся болестю.]]"
+      }
+     ],
+     "notes": {
+      "early": "Позначка Heritage: цих слів немає в Синайському кодексі та інших давніх грецьких рукописах."
+     }
     }
    }
   },
@@ -559,6 +1053,194 @@
    "endVerse": 11,
    "url": "https://heritage.faith/#/john/7/53-8:11",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/john/7/53-8:11?t=BSB",
+     "verses": [
+      {
+       "chapter": 7,
+       "verse": 53,
+       "text": "Then each went to his own home.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 31,
+         "note": "early",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Then each went to his own home.]]"
+      },
+      {
+       "chapter": 8,
+       "verse": 1,
+       "text": "But Jesus went to the Mount of Olives.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 38,
+         "note": "early",
+         "open": true,
+         "close": false
+        }
+       ],
+       "bracketed": "[[But Jesus went to the Mount of Olives."
+      },
+      {
+       "chapter": 8,
+       "verse": 2,
+       "text": "Early in the morning He went back into the temple courts. All the people came to Him, and He sat down to teach them.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 116,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Early in the morning He went back into the temple courts. All the people came to Him, and He sat down to teach them."
+      },
+      {
+       "chapter": 8,
+       "verse": 3,
+       "text": "The scribes and Pharisees, however, brought to Him a woman caught in adultery. They made her stand before them",
+       "marks": [
+        {
+         "start": 0,
+         "end": 110,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "The scribes and Pharisees, however, brought to Him a woman caught in adultery. They made her stand before them"
+      },
+      {
+       "chapter": 8,
+       "verse": 4,
+       "text": "and said, “Teacher, this woman was caught in the act of adultery.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 65,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "and said, “Teacher, this woman was caught in the act of adultery."
+      },
+      {
+       "chapter": 8,
+       "verse": 5,
+       "text": "In the Law Moses commanded us to stone such a woman. So what do You say?”",
+       "marks": [
+        {
+         "start": 0,
+         "end": 73,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "In the Law Moses commanded us to stone such a woman. So what do You say?”"
+      },
+      {
+       "chapter": 8,
+       "verse": 6,
+       "text": "They said this to test Him, in order to have a basis for accusing Him. But Jesus bent down and began to write on the ground with His finger.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 140,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "They said this to test Him, in order to have a basis for accusing Him. But Jesus bent down and began to write on the ground with His finger."
+      },
+      {
+       "chapter": 8,
+       "verse": 7,
+       "text": "When they continued to question Him, He straightened up and said to them, “Let him who is without sin among you be the first to cast a stone at her.”",
+       "marks": [
+        {
+         "start": 0,
+         "end": 149,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "When they continued to question Him, He straightened up and said to them, “Let him who is without sin among you be the first to cast a stone at her.”"
+      },
+      {
+       "chapter": 8,
+       "verse": 8,
+       "text": "And again He bent down and wrote on the ground.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 47,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And again He bent down and wrote on the ground."
+      },
+      {
+       "chapter": 8,
+       "verse": 9,
+       "text": "When they heard this, they began to go away one by one, beginning with the older ones, until only Jesus was left, with the woman standing there.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 144,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "When they heard this, they began to go away one by one, beginning with the older ones, until only Jesus was left, with the woman standing there."
+      },
+      {
+       "chapter": 8,
+       "verse": 10,
+       "text": "Then Jesus straightened up and asked her, “Woman, where are your accusers? Has no one condemned you?”",
+       "marks": [
+        {
+         "start": 0,
+         "end": 101,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Then Jesus straightened up and asked her, “Woman, where are your accusers? Has no one condemned you?”"
+      },
+      {
+       "chapter": 8,
+       "verse": 11,
+       "text": "“No one, Lord,” she answered. “Then neither do I condemn you,” Jesus declared. “Now go and sin no more.”",
+       "marks": [
+        {
+         "start": 0,
+         "end": 104,
+         "note": "early",
+         "open": false,
+         "close": true
+        }
+       ],
+       "bracketed": "“No one, Lord,” she answered. “Then neither do I condemn you,” Jesus declared. “Now go and sin no more.”]]"
+      }
+     ],
+     "notes": {
+      "early": "Heritage mark: Codex Sinaiticus and other early Greek manuscripts do not contain these words."
+     }
+    },
     "KJV": {
      "url": "https://heritage.faith/#/john/7/53-8:11?t=KJV",
      "verses": [
@@ -747,43 +1429,170 @@
       "early": "Heritage mark: Codex Sinaiticus and other early Greek manuscripts do not contain these words."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/john/7/53-8:11?t=BSB",
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/john/7/53-8:11?t=SYNO-W",
      "verses": [
       {
        "chapter": 7,
        "verse": 53,
-       "text": "Then each went to his own home.",
+       "text": "И разошлись все по домам.",
        "marks": [
         {
          "start": 0,
-         "end": 31,
+         "end": 25,
          "note": "early",
          "open": true,
          "close": true
         }
        ],
-       "bracketed": "[[Then each went to his own home.]]"
+       "bracketed": "[[И разошлись все по домам.]]"
       },
       {
        "chapter": 8,
        "verse": 1,
-       "text": "But Jesus went to the Mount of Olives.",
+       "text": "Иисус же пошел на гору Елеонскую.",
        "marks": [
         {
          "start": 0,
-         "end": 38,
+         "end": 33,
          "note": "early",
          "open": true,
          "close": false
         }
        ],
-       "bracketed": "[[But Jesus went to the Mount of Olives."
+       "bracketed": "[[Иисус же пошел на гору Елеонскую."
       },
       {
        "chapter": 8,
        "verse": 2,
-       "text": "Early in the morning He went back into the temple courts. All the people came to Him, and He sat down to teach them.",
+       "text": "А утром опять пришел в храм, и весь народ шел к Нему. Он сел и учил их.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 71,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "А утром опять пришел в храм, и весь народ шел к Нему. Он сел и учил их."
+      },
+      {
+       "chapter": 8,
+       "verse": 3,
+       "text": "Тут книжники и фарисеи привели к Нему женщину, взятую в прелюбодеянии, и, поставив ее посреди,",
+       "marks": [
+        {
+         "start": 0,
+         "end": 94,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Тут книжники и фарисеи привели к Нему женщину, взятую в прелюбодеянии, и, поставив ее посреди,"
+      },
+      {
+       "chapter": 8,
+       "verse": 4,
+       "text": "сказали Ему: Учитель! эта женщина взята в прелюбодеянии;",
+       "marks": [
+        {
+         "start": 0,
+         "end": 56,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "сказали Ему: Учитель! эта женщина взята в прелюбодеянии;"
+      },
+      {
+       "chapter": 8,
+       "verse": 5,
+       "text": "а Моисей в законе заповедал нам побивать таких камнями: Ты что скажешь?",
+       "marks": [
+        {
+         "start": 0,
+         "end": 71,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "а Моисей в законе заповедал нам побивать таких камнями: Ты что скажешь?"
+      },
+      {
+       "chapter": 8,
+       "verse": 6,
+       "text": "Говорили же это, искушая Его, чтобы найти что-нибудь к обвинению Его. Но Иисус, наклонившись низко, писал перстом на земле, не обращая на них внимания.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 151,
+         "note": "early",
+         "open": false,
+         "close": false
+        },
+        {
+         "start": 124,
+         "end": 151,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "Говорили же это, искушая Его, чтобы найти что-нибудь к обвинению Его. Но Иисус, наклонившись низко, писал перстом на земле, не обращая на них внимания.[[не обращая на них внимания.]]"
+      },
+      {
+       "chapter": 8,
+       "verse": 7,
+       "text": "Когда же продолжали спрашивать Его, Он, восклонившись, сказал им: кто из вас без греха, первый брось на нее камень.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 115,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Когда же продолжали спрашивать Его, Он, восклонившись, сказал им: кто из вас без греха, первый брось на нее камень."
+      },
+      {
+       "chapter": 8,
+       "verse": 8,
+       "text": "И опять, наклонившись низко, писал на земле.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 44,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "И опять, наклонившись низко, писал на земле."
+      },
+      {
+       "chapter": 8,
+       "verse": 9,
+       "text": "Они же, услышав то и будучи обличаемы совестью, стали уходить один за другим, начиная от старших до последних; и остался один Иисус и женщина, стоящая посреди.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 159,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Они же, услышав то и будучи обличаемы совестью, стали уходить один за другим, начиная от старших до последних; и остался один Иисус и женщина, стоящая посреди."
+      },
+      {
+       "chapter": 8,
+       "verse": 10,
+       "text": "Иисус, восклонившись и не видя никого, кроме женщины, сказал ей: женщина! где твои обвинители? никто не осудил тебя?",
        "marks": [
         {
          "start": 0,
@@ -793,12 +1602,126 @@
          "close": false
         }
        ],
-       "bracketed": "Early in the morning He went back into the temple courts. All the people came to Him, and He sat down to teach them."
+       "bracketed": "Иисус, восклонившись и не видя никого, кроме женщины, сказал ей: женщина! где твои обвинители? никто не осудил тебя?"
+      },
+      {
+       "chapter": 8,
+       "verse": 11,
+       "text": "Она отвечала: никто, Господи. Иисус сказал ей: и Я не осуждаю тебя; иди и впредь не греши.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 90,
+         "note": "early",
+         "open": false,
+         "close": true
+        }
+       ],
+       "bracketed": "Она отвечала: никто, Господи. Иисус сказал ей: и Я не осуждаю тебя; иди и впредь не греши.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Проверенное разночтение: эти слова есть в Синодальном переводе и отсутствуют в греческом издании Нестле 1904.",
+      "early": "Пометка Heritage: этих слов нет в Синайском кодексе и других древних греческих рукописях."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/john/7/53-8:11?t=UKRK",
+     "verses": [
+      {
+       "chapter": 7,
+       "verse": 53,
+       "text": "І пійшов кожен до дому свого.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 29,
+         "note": "early",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[І пійшов кожен до дому свого.]]"
+      },
+      {
+       "chapter": 8,
+       "verse": 1,
+       "text": "Ісус же пійшов на гору Оливну.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 30,
+         "note": "early",
+         "open": true,
+         "close": false
+        }
+       ],
+       "bracketed": "[[Ісус же пійшов на гору Оливну."
+      },
+      {
+       "chapter": 8,
+       "verse": 2,
+       "text": "Вранці ж ізнов прийшов у церкву, і всі люде приходили до Него; й сівши навчав їх.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 81,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Вранці ж ізнов прийшов у церкву, і всі люде приходили до Него; й сівши навчав їх."
       },
       {
        "chapter": 8,
        "verse": 3,
-       "text": "The scribes and Pharisees, however, brought to Him a woman caught in adultery. They made her stand before them",
+       "text": "Приводять же письменники та Фарисеї до Него жінку, схоплену в перелюбі, і, поставивши її посередині,",
+       "marks": [
+        {
+         "start": 0,
+         "end": 100,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Приводять же письменники та Фарисеї до Него жінку, схоплену в перелюбі, і, поставивши її посередині,"
+      },
+      {
+       "chapter": 8,
+       "verse": 4,
+       "text": "кажуть Йому: Учителю, сю жінку схоплено в перелюбі, на самому вчинку.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 69,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "кажуть Йому: Учителю, сю жінку схоплено в перелюбі, на самому вчинку."
+      },
+      {
+       "chapter": 8,
+       "verse": 5,
+       "text": "В законі ж Мойсей нам звелів таких каменувати; Ти ж що кажеш?",
+       "marks": [
+        {
+         "start": 0,
+         "end": 61,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "В законі ж Мойсей нам звелів таких каменувати; Ти ж що кажеш?"
+      },
+      {
+       "chapter": 8,
+       "verse": 6,
+       "text": "Се ж казали, спокушуючи Його, щоб мали чим винувати Його. Ісус же, схилившись до долу, писав пальцем по землі.",
        "marks": [
         {
          "start": 0,
@@ -808,131 +1731,86 @@
          "close": false
         }
        ],
-       "bracketed": "The scribes and Pharisees, however, brought to Him a woman caught in adultery. They made her stand before them"
-      },
-      {
-       "chapter": 8,
-       "verse": 4,
-       "text": "and said, “Teacher, this woman was caught in the act of adultery.",
-       "marks": [
-        {
-         "start": 0,
-         "end": 65,
-         "note": "early",
-         "open": false,
-         "close": false
-        }
-       ],
-       "bracketed": "and said, “Teacher, this woman was caught in the act of adultery."
-      },
-      {
-       "chapter": 8,
-       "verse": 5,
-       "text": "In the Law Moses commanded us to stone such a woman. So what do You say?”",
-       "marks": [
-        {
-         "start": 0,
-         "end": 73,
-         "note": "early",
-         "open": false,
-         "close": false
-        }
-       ],
-       "bracketed": "In the Law Moses commanded us to stone such a woman. So what do You say?”"
-      },
-      {
-       "chapter": 8,
-       "verse": 6,
-       "text": "They said this to test Him, in order to have a basis for accusing Him. But Jesus bent down and began to write on the ground with His finger.",
-       "marks": [
-        {
-         "start": 0,
-         "end": 140,
-         "note": "early",
-         "open": false,
-         "close": false
-        }
-       ],
-       "bracketed": "They said this to test Him, in order to have a basis for accusing Him. But Jesus bent down and began to write on the ground with His finger."
+       "bracketed": "Се ж казали, спокушуючи Його, щоб мали чим винувати Його. Ісус же, схилившись до долу, писав пальцем по землі."
       },
       {
        "chapter": 8,
        "verse": 7,
-       "text": "When they continued to question Him, He straightened up and said to them, “Let him who is without sin among you be the first to cast a stone at her.”",
+       "text": "Як же не переставали питати Його, піднявшись рече до них: Хто з вас без гріха, нехай первий кине камінь на неї.",
        "marks": [
         {
          "start": 0,
-         "end": 149,
+         "end": 111,
          "note": "early",
          "open": false,
          "close": false
         }
        ],
-       "bracketed": "When they continued to question Him, He straightened up and said to them, “Let him who is without sin among you be the first to cast a stone at her.”"
+       "bracketed": "Як же не переставали питати Його, піднявшись рече до них: Хто з вас без гріха, нехай первий кине камінь на неї."
       },
       {
        "chapter": 8,
        "verse": 8,
-       "text": "And again He bent down and wrote on the ground.",
+       "text": "І, знов, схилившись до долу, писав по землі.",
        "marks": [
         {
          "start": 0,
-         "end": 47,
+         "end": 44,
          "note": "early",
          "open": false,
          "close": false
         }
        ],
-       "bracketed": "And again He bent down and wrote on the ground."
+       "bracketed": "І, знов, схилившись до долу, писав по землі."
       },
       {
        "chapter": 8,
        "verse": 9,
-       "text": "When they heard this, they began to go away one by one, beginning with the older ones, until only Jesus was left, with the woman standing there.",
+       "text": "Вони ж, почувши й докорені совістю, вийшли один за одним, почавши від старших та аж до останніх; і зоставсь один Ісус та жінка, стоячи посередині.",
        "marks": [
         {
          "start": 0,
-         "end": 144,
+         "end": 146,
          "note": "early",
          "open": false,
          "close": false
         }
        ],
-       "bracketed": "When they heard this, they began to go away one by one, beginning with the older ones, until only Jesus was left, with the woman standing there."
+       "bracketed": "Вони ж, почувши й докорені совістю, вийшли один за одним, почавши від старших та аж до останніх; і зоставсь один Ісус та жінка, стоячи посередині."
       },
       {
        "chapter": 8,
        "verse": 10,
-       "text": "Then Jesus straightened up and asked her, “Woman, where are your accusers? Has no one condemned you?”",
+       "text": "Піднявши ся ж Ісус і нікого не бачивши, тільки жінку, рече їй: Жінко, де ж ті винувателі твої? ніхто тебе не осудив?",
        "marks": [
         {
          "start": 0,
-         "end": 101,
+         "end": 116,
          "note": "early",
          "open": false,
          "close": false
         }
        ],
-       "bracketed": "Then Jesus straightened up and asked her, “Woman, where are your accusers? Has no one condemned you?”"
+       "bracketed": "Піднявши ся ж Ісус і нікого не бачивши, тільки жінку, рече їй: Жінко, де ж ті винувателі твої? ніхто тебе не осудив?"
       },
       {
        "chapter": 8,
        "verse": 11,
-       "text": "“No one, Lord,” she answered. “Then neither do I condemn you,” Jesus declared. “Now go and sin no more.”",
+       "text": "Вона ж каже: Ніхто, Господи. Рече ж їй Ісус: І я тебе не суджу: йди, і більш не гріши.",
        "marks": [
         {
          "start": 0,
-         "end": 104,
+         "end": 86,
          "note": "early",
          "open": false,
          "close": true
         }
        ],
-       "bracketed": "“No one, Lord,” she answered. “Then neither do I condemn you,” Jesus declared. “Now go and sin no more.”]]"
+       "bracketed": "Вона ж каже: Ніхто, Господи. Рече ж їй Ісус: І я тебе не суджу: йди, і більш не гріши.]]"
       }
      ],
      "notes": {
-      "early": "Heritage mark: Codex Sinaiticus and other early Greek manuscripts do not contain these words."
+      "early": "Позначка Heritage: цих слів немає в Синайському кодексі та інших давніх грецьких рукописах."
      }
     }
    }
@@ -946,6 +1824,13 @@
    "endVerse": 36,
    "url": "https://heritage.faith/#/luke/17/36",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/luke/17/36?t=BSB",
+     "verses": [],
+     "missing": [
+      "17:36"
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/luke/17/36?t=KJV",
      "verses": [
@@ -969,12 +1854,51 @@
       "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/luke/17/36?t=BSB",
-     "verses": [],
-     "missing": [
-      "17:36"
-     ]
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/luke/17/36?t=SYNO-W",
+     "verses": [
+      {
+       "chapter": 17,
+       "verse": 36,
+       "text": "двое будут на поле: один возьмется, а другой оставится.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 55,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[двое будут на поле: один возьмется, а другой оставится.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Проверенное разночтение: эти слова есть в Синодальном переводе и отсутствуют в греческом издании Нестле 1904."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/luke/17/36?t=UKRK",
+     "verses": [
+      {
+       "chapter": 17,
+       "verse": 36,
+       "text": "Двоє будуть у полі; один візьметь ся, а другий зоставить ся.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 60,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Двоє будуть у полі; один візьметь ся, а другий зоставить ся.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Ці слова є в перекладі Куліша й Пулюя. У грецькому виданні Нестле 1904 року вони відсутні."
+     }
     }
    }
   },
@@ -987,6 +1911,13 @@
    "endVerse": 17,
    "url": "https://heritage.faith/#/luke/23/17",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/luke/23/17?t=BSB",
+     "verses": [],
+     "missing": [
+      "23:17"
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/luke/23/17?t=KJV",
      "verses": [
@@ -1010,12 +1941,51 @@
       "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/luke/23/17?t=BSB",
-     "verses": [],
-     "missing": [
-      "23:17"
-     ]
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/luke/23/17?t=SYNO-W",
+     "verses": [
+      {
+       "chapter": 23,
+       "verse": 17,
+       "text": "А ему и нужно было для праздника отпустить им одного узника.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 60,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[А ему и нужно было для праздника отпустить им одного узника.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Проверенное разночтение: эти слова есть в Синодальном переводе и отсутствуют в греческом издании Нестле 1904."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/luke/23/17?t=UKRK",
+     "verses": [
+      {
+       "chapter": 23,
+       "verse": 17,
+       "text": "(Треба ж йому було відпускати їм що-сьвята одного.)",
+       "marks": [
+        {
+         "start": 0,
+         "end": 51,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[(Треба ж йому було відпускати їм що-сьвята одного.)]]"
+      }
+     ],
+     "notes": {
+      "absent": "Ці слова є в перекладі Куліша й Пулюя. У грецькому виданні Нестле 1904 року вони відсутні."
+     }
     }
    }
   },
@@ -1028,6 +1998,13 @@
    "endVerse": 26,
    "url": "https://heritage.faith/#/mark/11/26",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/mark/11/26?t=BSB",
+     "verses": [],
+     "missing": [
+      "11:26"
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/mark/11/26?t=KJV",
      "verses": [
@@ -1051,12 +2028,51 @@
       "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/mark/11/26?t=BSB",
-     "verses": [],
-     "missing": [
-      "11:26"
-     ]
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/mark/11/26?t=SYNO-W",
+     "verses": [
+      {
+       "chapter": 11,
+       "verse": 26,
+       "text": "Если же не прощаете, то и Отец ваш Небесный не простит вам согрешений ваших.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 76,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Если же не прощаете, то и Отец ваш Небесный не простит вам согрешений ваших.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Проверенное разночтение: эти слова есть в Синодальном переводе и отсутствуют в греческом издании Нестле 1904."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/mark/11/26?t=UKRK",
+     "verses": [
+      {
+       "chapter": 11,
+       "verse": 26,
+       "text": "Коли ж ви не прощаєте, то й Отець ваш, що на небі, не простить вам провин ваших.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 80,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Коли ж ви не прощаєте, то й Отець ваш, що на небі, не простить вам провин ваших.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Ці слова є в перекладі Куліша й Пулюя. У грецькому виданні Нестле 1904 року вони відсутні."
+     }
     }
    }
   },
@@ -1069,6 +2085,13 @@
    "endVerse": 28,
    "url": "https://heritage.faith/#/mark/15/28",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/mark/15/28?t=BSB",
+     "verses": [],
+     "missing": [
+      "15:28"
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/mark/15/28?t=KJV",
      "verses": [
@@ -1092,12 +2115,51 @@
       "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/mark/15/28?t=BSB",
-     "verses": [],
-     "missing": [
-      "15:28"
-     ]
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/mark/15/28?t=SYNO-W",
+     "verses": [
+      {
+       "chapter": 15,
+       "verse": 28,
+       "text": "И сбылось слово Писания: и к злодеям причтен.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 45,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[И сбылось слово Писания: и к злодеям причтен.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Проверенное разночтение: эти слова есть в Синодальном переводе и отсутствуют в греческом издании Нестле 1904."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/mark/15/28?t=UKRK",
+     "verses": [
+      {
+       "chapter": 15,
+       "verse": 28,
+       "text": "І справдилось писаннє, що глаголе: І з беззаконними полічено Його.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 66,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[І справдилось писаннє, що глаголе: І з беззаконними полічено Його.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Ці слова є в перекладі Куліша й Пулюя. У грецькому виданні Нестле 1904 року вони відсутні."
+     }
     }
    }
   },
@@ -1110,6 +2172,194 @@
    "endVerse": 20,
    "url": "https://heritage.faith/#/mark/16/9-20",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/mark/16/9-20?t=BSB",
+     "verses": [
+      {
+       "chapter": 16,
+       "verse": 9,
+       "text": "Early on the first day of the week, after Jesus had risen, He appeared first to Mary Magdalene, from whom He had driven out seven demons.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 137,
+         "note": "early",
+         "open": true,
+         "close": false
+        }
+       ],
+       "bracketed": "[[Early on the first day of the week, after Jesus had risen, He appeared first to Mary Magdalene, from whom He had driven out seven demons."
+      },
+      {
+       "chapter": 16,
+       "verse": 10,
+       "text": "She went and told those who had been with Him, who were mourning and weeping.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 77,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "She went and told those who had been with Him, who were mourning and weeping."
+      },
+      {
+       "chapter": 16,
+       "verse": 11,
+       "text": "And when they heard that Jesus was alive and she had seen Him, they did not believe it.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 87,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And when they heard that Jesus was alive and she had seen Him, they did not believe it."
+      },
+      {
+       "chapter": 16,
+       "verse": 12,
+       "text": "After this, Jesus appeared in a different form to two of them as they walked along in the country.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 98,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "After this, Jesus appeared in a different form to two of them as they walked along in the country."
+      },
+      {
+       "chapter": 16,
+       "verse": 13,
+       "text": "And they went back and reported it to the rest, but they did not believe them either.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 85,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And they went back and reported it to the rest, but they did not believe them either."
+      },
+      {
+       "chapter": 16,
+       "verse": 14,
+       "text": "Later, as they were eating, Jesus appeared to the Eleven and rebuked them for their unbelief and hardness of heart, because they did not believe those who had seen Him after He had risen.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 187,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Later, as they were eating, Jesus appeared to the Eleven and rebuked them for their unbelief and hardness of heart, because they did not believe those who had seen Him after He had risen."
+      },
+      {
+       "chapter": 16,
+       "verse": 15,
+       "text": "And He said to them, “Go into all the world and preach the gospel to every creature.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 84,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And He said to them, “Go into all the world and preach the gospel to every creature."
+      },
+      {
+       "chapter": 16,
+       "verse": 16,
+       "text": "Whoever believes and is baptized will be saved, but whoever does not believe will be condemned.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 95,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Whoever believes and is baptized will be saved, but whoever does not believe will be condemned."
+      },
+      {
+       "chapter": 16,
+       "verse": 17,
+       "text": "And these signs will accompany those who believe: In My name they will drive out demons; they will speak in new tongues;",
+       "marks": [
+        {
+         "start": 0,
+         "end": 120,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "And these signs will accompany those who believe: In My name they will drive out demons; they will speak in new tongues;"
+      },
+      {
+       "chapter": 16,
+       "verse": 18,
+       "text": "they will pick up snakes with their hands, and if they drink any deadly poison, it will not harm them; they will lay their hands on the sick, and they will be made well.”",
+       "marks": [
+        {
+         "start": 0,
+         "end": 170,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "they will pick up snakes with their hands, and if they drink any deadly poison, it will not harm them; they will lay their hands on the sick, and they will be made well.”"
+      },
+      {
+       "chapter": 16,
+       "verse": 19,
+       "text": "After the Lord Jesus had spoken to them, He was taken up into heaven and sat down at the right hand of God.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 107,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "After the Lord Jesus had spoken to them, He was taken up into heaven and sat down at the right hand of God."
+      },
+      {
+       "chapter": 16,
+       "verse": 20,
+       "text": "And they went out and preached everywhere, and the Lord worked through them, confirming His word by the signs that accompanied it.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 130,
+         "note": "early",
+         "open": false,
+         "close": true
+        }
+       ],
+       "bracketed": "And they went out and preached everywhere, and the Lord worked through them, confirming His word by the signs that accompanied it.]]"
+      }
+     ],
+     "notes": {
+      "early": "Heritage mark: Codex Sinaiticus and other early Greek manuscripts do not contain these words."
+     }
+    },
     "KJV": {
      "url": "https://heritage.faith/#/mark/16/9-20?t=KJV",
      "verses": [
@@ -1302,43 +2552,321 @@
       "early": "Heritage mark: Codex Sinaiticus and other early Greek manuscripts do not contain these words."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/mark/16/9-20?t=BSB",
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/mark/16/9-20?t=SYNO-W",
      "verses": [
       {
        "chapter": 16,
        "verse": 9,
-       "text": "Early on the first day of the week, after Jesus had risen, He appeared first to Mary Magdalene, from whom He had driven out seven demons.",
+       "text": "Воскреснув рано в первый день недели, Иисус явился сперва Марии Магдалине, из которой изгнал семь бесов.",
        "marks": [
         {
          "start": 0,
-         "end": 137,
+         "end": 104,
          "note": "early",
          "open": true,
          "close": false
         }
        ],
-       "bracketed": "[[Early on the first day of the week, after Jesus had risen, He appeared first to Mary Magdalene, from whom He had driven out seven demons."
+       "bracketed": "[[Воскреснув рано в первый день недели, Иисус явился сперва Марии Магдалине, из которой изгнал семь бесов."
       },
       {
        "chapter": 16,
        "verse": 10,
-       "text": "She went and told those who had been with Him, who were mourning and weeping.",
+       "text": "Она пошла и возвестила бывшим с Ним, плачущим и рыдающим;",
        "marks": [
         {
          "start": 0,
-         "end": 77,
+         "end": 57,
          "note": "early",
          "open": false,
          "close": false
         }
        ],
-       "bracketed": "She went and told those who had been with Him, who were mourning and weeping."
+       "bracketed": "Она пошла и возвестила бывшим с Ним, плачущим и рыдающим;"
       },
       {
        "chapter": 16,
        "verse": 11,
-       "text": "And when they heard that Jesus was alive and she had seen Him, they did not believe it.",
+       "text": "но они, услышав, что Он жив и она видела Его, - не поверили.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 60,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "но они, услышав, что Он жив и она видела Его, - не поверили."
+      },
+      {
+       "chapter": 16,
+       "verse": 12,
+       "text": "После сего явился в ином образе двум из них на дороге, когда они шли в селение.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 79,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "После сего явился в ином образе двум из них на дороге, когда они шли в селение."
+      },
+      {
+       "chapter": 16,
+       "verse": 13,
+       "text": "И те, возвратившись, возвестили прочим; но и им не поверили.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 60,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "И те, возвратившись, возвестили прочим; но и им не поверили."
+      },
+      {
+       "chapter": 16,
+       "verse": 14,
+       "text": "Наконец, явился самим одиннадцати, возлежавшим на вечери, и упрекал их за неверие и жестокосердие, что видевшим Его воскресшего не поверили.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 140,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Наконец, явился самим одиннадцати, возлежавшим на вечери, и упрекал их за неверие и жестокосердие, что видевшим Его воскресшего не поверили."
+      },
+      {
+       "chapter": 16,
+       "verse": 15,
+       "text": "И сказал им: идите по всему миру и проповедуйте Евангелие всей твари.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 69,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "И сказал им: идите по всему миру и проповедуйте Евангелие всей твари."
+      },
+      {
+       "chapter": 16,
+       "verse": 16,
+       "text": "Кто будет веровать и креститься, спасен будет; а кто не будет веровать, осужден будет.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 86,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Кто будет веровать и креститься, спасен будет; а кто не будет веровать, осужден будет."
+      },
+      {
+       "chapter": 16,
+       "verse": 17,
+       "text": "Уверовавших же будут сопровождать сии знамения: именем Моим будут изгонять бесов; будут говорить новыми языками;",
+       "marks": [
+        {
+         "start": 0,
+         "end": 112,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Уверовавших же будут сопровождать сии знамения: именем Моим будут изгонять бесов; будут говорить новыми языками;"
+      },
+      {
+       "chapter": 16,
+       "verse": 18,
+       "text": "будут брать змей; и если что смертоносное выпьют, не повредит им; возложат руки на больных, и они будут здоровы.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 112,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "будут брать змей; и если что смертоносное выпьют, не повредит им; возложат руки на больных, и они будут здоровы."
+      },
+      {
+       "chapter": 16,
+       "verse": 19,
+       "text": "И так Господь, после беседования с ними, вознесся на небо и воссел одесную Бога.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 80,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "И так Господь, после беседования с ними, вознесся на небо и воссел одесную Бога."
+      },
+      {
+       "chapter": 16,
+       "verse": 20,
+       "text": "А они пошли и проповедывали везде, при Господнем содействии и подкреплении слова последующими знамениями. Аминь.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 112,
+         "note": "early",
+         "open": false,
+         "close": true
+        }
+       ],
+       "bracketed": "А они пошли и проповедывали везде, при Господнем содействии и подкреплении слова последующими знамениями. Аминь.]]"
+      }
+     ],
+     "notes": {
+      "early": "Пометка Heritage: этих слов нет в Синайском кодексе и других древних греческих рукописях."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/mark/16/9-20?t=UKRK",
+     "verses": [
+      {
+       "chapter": 16,
+       "verse": 9,
+       "text": "Воскреснувши ж уранці первого дня тижня, явивсь найперше Мариї Магдалині, що з неї вигняв сім бісів.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 100,
+         "note": "early",
+         "open": true,
+         "close": false
+        }
+       ],
+       "bracketed": "[[Воскреснувши ж уранці первого дня тижня, явивсь найперше Мариї Магдалині, що з неї вигняв сім бісів."
+      },
+      {
+       "chapter": 16,
+       "verse": 10,
+       "text": "Вона пійшовши, сповістила тих, що були з Ним, як сумували та плакали.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 69,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Вона пійшовши, сповістила тих, що були з Ним, як сумували та плакали."
+      },
+      {
+       "chapter": 16,
+       "verse": 11,
+       "text": "А ті, почувши, що живий, і вона Його бачила, не поняли віри.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 60,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "А ті, почувши, що живий, і вона Його бачила, не поняли віри."
+      },
+      {
+       "chapter": 16,
+       "verse": 12,
+       "text": "Після ж того двоїм із них в дорозі явив ся в иншому виді, як ійшли на село.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 75,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Після ж того двоїм із них в дорозі явив ся в иншому виді, як ійшли на село."
+      },
+      {
+       "chapter": 16,
+       "verse": 13,
+       "text": "І вони, пійшовши, сповістили других, та й тим не поняли віри.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 61,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "І вони, пійшовши, сповістили других, та й тим не поняли віри."
+      },
+      {
+       "chapter": 16,
+       "verse": 14,
+       "text": "Опісля явивсь одинайцятьом їм сидячим за столом, і дорікав їм недовірством їх і жорстокостю серця, що тим, котрі бачили Його воскресшого, не поняли віри.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 153,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Опісля явивсь одинайцятьом їм сидячим за столом, і дорікав їм недовірством їх і жорстокостю серця, що тим, котрі бачили Його воскресшого, не поняли віри."
+      },
+      {
+       "chapter": 16,
+       "verse": 15,
+       "text": "І рече їм: Ійдіть по всьому сьвіту й проповідуйте євангелию усякому твориву.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 76,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "І рече їм: Ійдіть по всьому сьвіту й проповідуйте євангелию усякому твориву."
+      },
+      {
+       "chapter": 16,
+       "verse": 16,
+       "text": "Хто вірувати ме та охрестить ся, спасеть ся; а хто не вірувати ме, осудить ся.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 78,
+         "note": "early",
+         "open": false,
+         "close": false
+        }
+       ],
+       "bracketed": "Хто вірувати ме та охрестить ся, спасеть ся; а хто не вірувати ме, осудить ся."
+      },
+      {
+       "chapter": 16,
+       "verse": 17,
+       "text": "Ознаки ж віруючим такі будуть: імям моїм бісів виганяти муть; мовами заговорять новими;",
        "marks": [
         {
          "start": 0,
@@ -1348,146 +2876,64 @@
          "close": false
         }
        ],
-       "bracketed": "And when they heard that Jesus was alive and she had seen Him, they did not believe it."
-      },
-      {
-       "chapter": 16,
-       "verse": 12,
-       "text": "After this, Jesus appeared in a different form to two of them as they walked along in the country.",
-       "marks": [
-        {
-         "start": 0,
-         "end": 98,
-         "note": "early",
-         "open": false,
-         "close": false
-        }
-       ],
-       "bracketed": "After this, Jesus appeared in a different form to two of them as they walked along in the country."
-      },
-      {
-       "chapter": 16,
-       "verse": 13,
-       "text": "And they went back and reported it to the rest, but they did not believe them either.",
-       "marks": [
-        {
-         "start": 0,
-         "end": 85,
-         "note": "early",
-         "open": false,
-         "close": false
-        }
-       ],
-       "bracketed": "And they went back and reported it to the rest, but they did not believe them either."
-      },
-      {
-       "chapter": 16,
-       "verse": 14,
-       "text": "Later, as they were eating, Jesus appeared to the Eleven and rebuked them for their unbelief and hardness of heart, because they did not believe those who had seen Him after He had risen.",
-       "marks": [
-        {
-         "start": 0,
-         "end": 187,
-         "note": "early",
-         "open": false,
-         "close": false
-        }
-       ],
-       "bracketed": "Later, as they were eating, Jesus appeared to the Eleven and rebuked them for their unbelief and hardness of heart, because they did not believe those who had seen Him after He had risen."
-      },
-      {
-       "chapter": 16,
-       "verse": 15,
-       "text": "And He said to them, “Go into all the world and preach the gospel to every creature.",
-       "marks": [
-        {
-         "start": 0,
-         "end": 84,
-         "note": "early",
-         "open": false,
-         "close": false
-        }
-       ],
-       "bracketed": "And He said to them, “Go into all the world and preach the gospel to every creature."
-      },
-      {
-       "chapter": 16,
-       "verse": 16,
-       "text": "Whoever believes and is baptized will be saved, but whoever does not believe will be condemned.",
-       "marks": [
-        {
-         "start": 0,
-         "end": 95,
-         "note": "early",
-         "open": false,
-         "close": false
-        }
-       ],
-       "bracketed": "Whoever believes and is baptized will be saved, but whoever does not believe will be condemned."
-      },
-      {
-       "chapter": 16,
-       "verse": 17,
-       "text": "And these signs will accompany those who believe: In My name they will drive out demons; they will speak in new tongues;",
-       "marks": [
-        {
-         "start": 0,
-         "end": 120,
-         "note": "early",
-         "open": false,
-         "close": false
-        }
-       ],
-       "bracketed": "And these signs will accompany those who believe: In My name they will drive out demons; they will speak in new tongues;"
+       "bracketed": "Ознаки ж віруючим такі будуть: імям моїм бісів виганяти муть; мовами заговорять новими;"
       },
       {
        "chapter": 16,
        "verse": 18,
-       "text": "they will pick up snakes with their hands, and if they drink any deadly poison, it will not harm them; they will lay their hands on the sick, and they will be made well.”",
+       "text": "гадюк брати муть, і, коли смертнього чого випють, не шкодити ме їм; на недужих руки класти муть, і одужувати муть.",
        "marks": [
         {
          "start": 0,
-         "end": 170,
+         "end": 114,
          "note": "early",
          "open": false,
          "close": false
         }
        ],
-       "bracketed": "they will pick up snakes with their hands, and if they drink any deadly poison, it will not harm them; they will lay their hands on the sick, and they will be made well.”"
+       "bracketed": "гадюк брати муть, і, коли смертнього чого випють, не шкодити ме їм; на недужих руки класти муть, і одужувати муть."
       },
       {
        "chapter": 16,
        "verse": 19,
-       "text": "After the Lord Jesus had spoken to them, He was taken up into heaven and sat down at the right hand of God.",
+       "text": "Господь же, після того, як промовив до них, возніс ся на небо, й сів по правиці в Бога.",
        "marks": [
         {
          "start": 0,
-         "end": 107,
+         "end": 87,
          "note": "early",
          "open": false,
          "close": false
         }
        ],
-       "bracketed": "After the Lord Jesus had spoken to them, He was taken up into heaven and sat down at the right hand of God."
+       "bracketed": "Господь же, після того, як промовив до них, возніс ся на небо, й сів по правиці в Бога."
       },
       {
        "chapter": 16,
        "verse": 20,
-       "text": "And they went out and preached everywhere, and the Lord worked through them, confirming His word by the signs that accompanied it.",
+       "text": "Вони ж вийшовши, проповідували всюди, а Господь допомагав, і слово стверджував услід ознаками. Амінь.",
        "marks": [
         {
          "start": 0,
-         "end": 130,
+         "end": 94,
          "note": "early",
          "open": false,
          "close": true
+        },
+        {
+         "start": 95,
+         "end": 101,
+         "note": "absent",
+         "open": true,
+         "close": true
         }
        ],
-       "bracketed": "And they went out and preached everywhere, and the Lord worked through them, confirming His word by the signs that accompanied it.]]"
+       "bracketed": "Вони ж вийшовши, проповідували всюди, а Господь допомагав, і слово стверджував услід ознаками.]] [[Амінь.]]"
       }
      ],
      "notes": {
-      "early": "Heritage mark: Codex Sinaiticus and other early Greek manuscripts do not contain these words."
+      "absent": "Ці слова є в перекладі Куліша й Пулюя. У грецькому виданні Нестле 1904 року вони відсутні.",
+      "early": "Позначка Heritage: цих слів немає в Синайському кодексі та інших давніх грецьких рукописах."
      }
     }
    }
@@ -1501,6 +2947,13 @@
    "endVerse": 16,
    "url": "https://heritage.faith/#/mark/7/16",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/mark/7/16?t=BSB",
+     "verses": [],
+     "missing": [
+      "7:16"
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/mark/7/16?t=KJV",
      "verses": [
@@ -1524,12 +2977,51 @@
       "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/mark/7/16?t=BSB",
-     "verses": [],
-     "missing": [
-      "7:16"
-     ]
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/mark/7/16?t=SYNO-W",
+     "verses": [
+      {
+       "chapter": 7,
+       "verse": 16,
+       "text": "Если кто имеет уши слышать, да слышит!",
+       "marks": [
+        {
+         "start": 0,
+         "end": 38,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Если кто имеет уши слышать, да слышит!]]"
+      }
+     ],
+     "notes": {
+      "absent": "Проверенное разночтение: эти слова есть в Синодальном переводе и отсутствуют в греческом издании Нестле 1904."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/mark/7/16?t=UKRK",
+     "verses": [
+      {
+       "chapter": 7,
+       "verse": 16,
+       "text": "Коли хто має уші слухати, нехай слухає.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 39,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Коли хто має уші слухати, нехай слухає.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Ці слова є в перекладі Куліша й Пулюя. У грецькому виданні Нестле 1904 року вони відсутні."
+     }
     }
    }
   },
@@ -1542,6 +3034,13 @@
    "endVerse": 44,
    "url": "https://heritage.faith/#/mark/9/44",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/mark/9/44?t=BSB",
+     "verses": [],
+     "missing": [
+      "9:44"
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/mark/9/44?t=KJV",
      "verses": [
@@ -1565,12 +3064,51 @@
       "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/mark/9/44?t=BSB",
-     "verses": [],
-     "missing": [
-      "9:44"
-     ]
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/mark/9/44?t=SYNO-W",
+     "verses": [
+      {
+       "chapter": 9,
+       "verse": 44,
+       "text": "где червь их не умирает и огонь не угасает.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 43,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[где червь их не умирает и огонь не угасает.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Проверенное разночтение: эти слова есть в Синодальном переводе и отсутствуют в греческом издании Нестле 1904."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/mark/9/44?t=UKRK",
+     "verses": [
+      {
+       "chapter": 9,
+       "verse": 44,
+       "text": "де червяк їх не вмирає, й огонь не вгасає.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 42,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[де червяк їх не вмирає, й огонь не вгасає.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Ці слова є в перекладі Куліша й Пулюя. У грецькому виданні Нестле 1904 року вони відсутні."
+     }
     }
    }
   },
@@ -1583,6 +3121,13 @@
    "endVerse": 46,
    "url": "https://heritage.faith/#/mark/9/46",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/mark/9/46?t=BSB",
+     "verses": [],
+     "missing": [
+      "9:46"
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/mark/9/46?t=KJV",
      "verses": [
@@ -1606,12 +3151,51 @@
       "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/mark/9/46?t=BSB",
-     "verses": [],
-     "missing": [
-      "9:46"
-     ]
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/mark/9/46?t=SYNO-W",
+     "verses": [
+      {
+       "chapter": 9,
+       "verse": 46,
+       "text": "где червь их не умирает и огонь не угасает.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 43,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[где червь их не умирает и огонь не угасает.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Проверенное разночтение: эти слова есть в Синодальном переводе и отсутствуют в греческом издании Нестле 1904."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/mark/9/46?t=UKRK",
+     "verses": [
+      {
+       "chapter": 9,
+       "verse": 46,
+       "text": "де червяк їх не вмирає й огонь не вгасає.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 41,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[де червяк їх не вмирає й огонь не вгасає.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Ці слова є в перекладі Куліша й Пулюя. У грецькому виданні Нестле 1904 року вони відсутні."
+     }
     }
    }
   },
@@ -1624,6 +3208,13 @@
    "endVerse": 21,
    "url": "https://heritage.faith/#/matthew/17/21",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/matthew/17/21?t=BSB",
+     "verses": [],
+     "missing": [
+      "17:21"
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/matthew/17/21?t=KJV",
      "verses": [
@@ -1647,12 +3238,51 @@
       "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/matthew/17/21?t=BSB",
-     "verses": [],
-     "missing": [
-      "17:21"
-     ]
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/matthew/17/21?t=SYNO-W",
+     "verses": [
+      {
+       "chapter": 17,
+       "verse": 21,
+       "text": "сей же род изгоняется только молитвою и постом.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 47,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[сей же род изгоняется только молитвою и постом.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Проверенное разночтение: эти слова есть в Синодальном переводе и отсутствуют в греческом издании Нестле 1904."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/matthew/17/21?t=UKRK",
+     "verses": [
+      {
+       "chapter": 17,
+       "verse": 21,
+       "text": "Се ж кодло не виходить, як тільки молитвою та постом.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 53,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Се ж кодло не виходить, як тільки молитвою та постом.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Ці слова є в перекладі Куліша й Пулюя. У грецькому виданні Нестле 1904 року вони відсутні."
+     }
     }
    }
   },
@@ -1665,6 +3295,13 @@
    "endVerse": 11,
    "url": "https://heritage.faith/#/matthew/18/11",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/matthew/18/11?t=BSB",
+     "verses": [],
+     "missing": [
+      "18:11"
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/matthew/18/11?t=KJV",
      "verses": [
@@ -1688,12 +3325,51 @@
       "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/matthew/18/11?t=BSB",
-     "verses": [],
-     "missing": [
-      "18:11"
-     ]
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/matthew/18/11?t=SYNO-W",
+     "verses": [
+      {
+       "chapter": 18,
+       "verse": 11,
+       "text": "Ибо Сын Человеческий пришел взыскать и спасти погибшее.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 55,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Ибо Сын Человеческий пришел взыскать и спасти погибшее.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Проверенное разночтение: эти слова есть в Синодальном переводе и отсутствуют в греческом издании Нестле 1904."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/matthew/18/11?t=UKRK",
+     "verses": [
+      {
+       "chapter": 18,
+       "verse": 11,
+       "text": "Син бо чоловічий прийшов спасати загублене.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 43,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Син бо чоловічий прийшов спасати загублене.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Ці слова є в перекладі Куліша й Пулюя. У грецькому виданні Нестле 1904 року вони відсутні."
+     }
     }
    }
   },
@@ -1706,6 +3382,13 @@
    "endVerse": 14,
    "url": "https://heritage.faith/#/matthew/23/14",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/matthew/23/14?t=BSB",
+     "verses": [],
+     "missing": [
+      "23:14"
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/matthew/23/14?t=KJV",
      "verses": [
@@ -1729,12 +3412,51 @@
       "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/matthew/23/14?t=BSB",
-     "verses": [],
-     "missing": [
-      "23:14"
-     ]
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/matthew/23/14?t=SYNO-W",
+     "verses": [
+      {
+       "chapter": 23,
+       "verse": 14,
+       "text": "Горе вам, книжники и фарисеи, лицемеры, что поедаете домы вдов и лицемерно долго молитесь: за то примете тем большее осуждение.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 127,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Горе вам, книжники и фарисеи, лицемеры, что поедаете домы вдов и лицемерно долго молитесь: за то примете тем большее осуждение.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Проверенное разночтение: эти слова есть в Синодальном переводе и отсутствуют в греческом издании Нестле 1904."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/matthew/23/14?t=UKRK",
+     "verses": [
+      {
+       "chapter": 23,
+       "verse": 14,
+       "text": "Горе вам, письменники та Фарисеї, лицеміри! що жерете доми вдовиць, й задля виду довго молитесь; тим ще тяжчий приймете осуд.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 125,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Горе вам, письменники та Фарисеї, лицеміри! що жерете доми вдовиць, й задля виду довго молитесь; тим ще тяжчий приймете осуд.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Ці слова є в перекладі Куліша й Пулюя. У грецькому виданні Нестле 1904 року вони відсутні."
+     }
     }
    }
   },
@@ -1747,6 +3469,16 @@
    "endVerse": 13,
    "url": "https://heritage.faith/#/psalms/145/13",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/psalms/145/13?t=BSB",
+     "verses": [
+      {
+       "chapter": 145,
+       "verse": 13,
+       "text": "Your kingdom is an everlasting kingdom, and Your dominion endures through all generations. The LORD is faithful in all His words and kind in all His actions."
+      }
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/psalms/145/13?t=KJV",
      "verses": [
@@ -1757,13 +3489,23 @@
       }
      ]
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/psalms/145/13?t=BSB",
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/psalms/145/13?t=SYNO-W",
      "verses": [
       {
        "chapter": 145,
        "verse": 13,
-       "text": "Your kingdom is an everlasting kingdom, and Your dominion endures through all generations. The LORD is faithful in all His words and kind in all His actions."
+       "text": "Царство Твое - царство всех веков, и владычество Твое во все роды. Верен Господь во всех словах Своих и свят во всех делах Своих."
+      }
+     ]
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/psalms/145/13?t=UKRK",
+     "verses": [
+      {
+       "chapter": 145,
+       "verse": 13,
+       "text": "Царство твоє, царство всіх віків, і влада твоя через всі роди."
       }
      ]
     }
@@ -1778,6 +3520,16 @@
    "endVerse": 16,
    "url": "https://heritage.faith/#/psalms/22/16",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/psalms/22/16?t=BSB",
+     "verses": [
+      {
+       "chapter": 22,
+       "verse": 16,
+       "text": "For dogs surround me; a band of evil men encircles me; they have pierced my hands and feet."
+      }
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/psalms/22/16?t=KJV",
      "verses": [
@@ -1788,13 +3540,23 @@
       }
      ]
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/psalms/22/16?t=BSB",
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/psalms/22/16?t=SYNO-W",
      "verses": [
       {
        "chapter": 22,
        "verse": 16,
-       "text": "For dogs surround me; a band of evil men encircles me; they have pierced my hands and feet."
+       "text": "Ибо псы окружили меня, скопище злых обступило меня, пронзили руки мои и ноги мои."
+      }
+     ]
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/psalms/22/16?t=UKRK",
+     "verses": [
+      {
+       "chapter": 22,
+       "verse": 16,
+       "text": "Бо собаки обсіли мене, голота злюків облягла мене; перекопали руки і ноги мої;"
       }
      ]
     }
@@ -1809,6 +3571,13 @@
    "endVerse": 24,
    "url": "https://heritage.faith/#/romans/16/24",
    "texts": {
+    "BSB": {
+     "url": "https://heritage.faith/#/romans/16/24?t=BSB",
+     "verses": [],
+     "missing": [
+      "16:24"
+     ]
+    },
     "KJV": {
      "url": "https://heritage.faith/#/romans/16/24?t=KJV",
      "verses": [
@@ -1832,12 +3601,51 @@
       "absent": "Heritage mark: these words are in the KJV but not in the Nestle 1904 Greek New Testament."
      }
     },
-    "BSB": {
-     "url": "https://heritage.faith/#/romans/16/24?t=BSB",
-     "verses": [],
-     "missing": [
-      "16:24"
-     ]
+    "SYNO-W": {
+     "url": "https://heritage.faith/#/romans/16/24?t=SYNO-W",
+     "verses": [
+      {
+       "chapter": 16,
+       "verse": 24,
+       "text": "Благодать Господа нашего Иисуса Христа со всеми вами. Аминь",
+       "marks": [
+        {
+         "start": 0,
+         "end": 59,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Благодать Господа нашего Иисуса Христа со всеми вами. Аминь]]"
+      }
+     ],
+     "notes": {
+      "absent": "Проверенное разночтение: эти слова есть в Синодальном переводе и отсутствуют в греческом издании Нестле 1904."
+     }
+    },
+    "UKRK": {
+     "url": "https://heritage.faith/#/romans/16/24?t=UKRK",
+     "verses": [
+      {
+       "chapter": 16,
+       "verse": 24,
+       "text": "Благодать Господа нашого Ісуса Христа з усіма вами. Амінь.",
+       "marks": [
+        {
+         "start": 0,
+         "end": 58,
+         "note": "absent",
+         "open": true,
+         "close": true
+        }
+       ],
+       "bracketed": "[[Благодать Господа нашого Ісуса Христа з усіма вами. Амінь.]]"
+      }
+     ],
+     "notes": {
+      "absent": "Ці слова є в перекладі Куліша й Пулюя. У грецькому виданні Нестле 1904 року вони відсутні."
+     }
     }
    }
   }

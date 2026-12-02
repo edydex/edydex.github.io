@@ -26,7 +26,7 @@ for (const file of fs.readdirSync(blog).filter(name => /\.(md|njk)$/.test(name))
   for (const match of text.matchAll(/\{%-?\s*bible\s+(["'])(.*?)\1(?:\s*,\s*(["'])(.*?)\3)?\s*-?%\}/g)) refs.add(match[4] ?? match[2]);
 }
 
-const translations = ['KJV', 'BSB'];
+const translations = ['BSB', 'KJV', 'SYNO-W', 'UKRK']; // every public-domain translation Heritage exports
 let meta = exportVerses([], translations);
 const passages = {};
 for (const ref of [...refs].sort()) passages[ref] = Object.values(exportVerses([ref], translations).passages)[0];

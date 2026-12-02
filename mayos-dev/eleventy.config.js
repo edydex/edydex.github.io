@@ -23,19 +23,25 @@ export default function (config) {
   config.addFilter('json', data => JSON.stringify(data));
 
   // Posts: {% bible "Mark 16:9–20" %} links a passage to Heritage Study Bible and carries its
-  // KJV and BSB text for the hover card (assets/site.js). A second argument sets the passage
-  // when the visible words are shorter: {% bible "17:21", "Matthew 17:21" %}.
+  // text for the hover card (assets/site.js). A second argument sets the passage when the
+  // visible words are shorter: {% bible "17:21", "Matthew 17:21" %}.
+  // A post picks the card's translations in its front matter, e.g. "verseCards: [BSB, UKRK]"
+  // (BSB, KJV, SYNO-W, UKRK); default BSB. If none of them has the verse, the card shows the KJV.
   // The text comes from src/_data/heritageVerses.json; run "npm run verses" after adding a reference.
   const escapeHtml = text => String(text).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
   const versesFile = new URL('./src/_data/heritageVerses.json', import.meta.url);
   const shorten = (text, max = 200) => text.length <= max ? text : `${text.slice(0, text.lastIndexOf(' ', max))} …`;
   const cardText = entry => entry && entry.verses.length ? shorten(entry.verses.map(verse => verse.bracketed || verse.text).join(' ')) : '';
-  config.addShortcode('bible', (label, passage = label) => {
-    const found = JSON.parse(readFileSync(versesFile, 'utf8')).passages[passage];
+  config.addShortcode('bible', function (label, passage = label) {
+    const data = JSON.parse(readFileSync(versesFile, 'utf8'));
+    const found = data.passages[passage];
     if (!found) throw new Error(`"${passage}" is not in src/_data/heritageVerses.json. Run "npm run verses".`);
-    const {KJV, BSB} = found.texts;
-    const note = Object.values({...KJV.notes, ...BSB.notes})[0] || '';
-    return `<a href="${found.url}" data-ref="${escapeHtml(found.reference)}" data-kjv="${escapeHtml(cardText(KJV))}" data-bsb="${escapeHtml(cardText(BSB))}"${note ? ` data-note="${escapeHtml(note)}"` : ''}>${escapeHtml(label)}</a>`;
+    let ids = this.ctx?.verseCards || ['BSB'];
+    for (const id of ids) if (!found.texts[id]) throw new Error(`verseCards: unknown translation ${id} (use BSB, KJV, SYNO-W or UKRK).`);
+    if (!ids.some(id => cardText(found.texts[id])) && !ids.includes('KJV')) ids = [...ids, 'KJV'];
+    const rows = ids.map(id => ({t: data.translations[id].abbr, text: cardText(found.texts[id])}));
+    const notes = [...new Set(ids.flatMap(id => Object.values(found.texts[id].notes || {})))];
+    return `<a href="${found.url}" data-ref="${escapeHtml(found.reference)}" data-verses="${escapeHtml(JSON.stringify(rows))}"${notes.length ? ` data-note="${escapeHtml(notes.join(' '))}"` : ''}>${escapeHtml(label)}</a>`;
   });
   // Posts: {% tip "words in the text" %}note shown on hover, kept open on click{% endtip %}
   let tips = 0;
