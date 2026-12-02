@@ -122,12 +122,29 @@
 (() => {
   const tips = [...document.querySelectorAll('.tip')];
   if (!tips.length) return;
+  // A table scrolls sideways on narrow screens and would cut its notes off, so a note
+  // inside a table is placed against the window: under the line, as wide as the table.
+  const place = tip => {
+    const table = tip.closest('table');
+    if (!table) return;
+    const box = tip.querySelector('.tip-box');
+    const line = tip.querySelector('.tip-term').getBoundingClientRect();
+    const area = table.getBoundingClientRect();
+    const width = Math.min(area.width, innerWidth - 16);
+    // Open on the side with more room, never over the words themselves; scroll inside if it is still too tall.
+    const roomBelow = innerHeight - line.bottom - 14, roomAbove = line.top - 14;
+    const below = roomBelow >= roomAbove;
+    Object.assign(box.style, {position: 'fixed', right: 'auto', marginTop: '0', overflowY: 'auto', width: `${width}px`, maxHeight: `${Math.max(below ? roomBelow : roomAbove, 120)}px`, left: `${Math.min(Math.max(8, area.left), innerWidth - width - 8)}px`});
+    box.style.top = `${below ? line.bottom + 6 : line.top - 6 - box.offsetHeight}px`;
+  };
   const setOpen = (tip, open) => {
     tip.classList.toggle('open', open);
     tip.querySelector('.tip-term').setAttribute('aria-expanded', String(open));
+    if (open) place(tip);
   };
   for (const tip of tips) {
     const term = tip.querySelector('.tip-term');
+    tip.addEventListener('mouseenter', () => place(tip));
     term.addEventListener('click', () => {
       const open = !tip.classList.contains('open');
       for (const other of tips) if (other !== tip) setOpen(other, false);
@@ -142,6 +159,9 @@
   document.addEventListener('click', event => {
     if (!event.target.closest('.tip')) for (const tip of tips) setOpen(tip, false);
   });
+  const replace = () => { for (const tip of tips) if (tip.classList.contains('open') || tip.matches(':hover')) place(tip); };
+  addEventListener('scroll', replace, {passive: true});
+  addEventListener('resize', replace);
   document.addEventListener('keydown', event => {
     if (event.key !== 'Escape') return;
     for (const tip of tips.filter(tip => tip.classList.contains('open'))) {
