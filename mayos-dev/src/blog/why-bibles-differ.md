@@ -138,7 +138,7 @@ Because Heritage is free and open source, it uses public-domain and openly licen
 | Berean Standard Bible | Critical text | WLC and BHS; Septuagint (Rahlfs–Hanhart, Swete), Samaritan and scroll readings in notes | <span class="lic pd">Public domain</span> |
 | King James Version (1611) | Textus Receptus, mainly Beza | Bomberg's Rabbinic Bible | <span class="lic pd">Public domain</span> |
 | Literal Standard Version (2020) | Textus Receptus and Majority Text | Masoretic, with some Septuagint and scroll readings <span class="unconf">from its preface, not confirmed</span> | <span class="lic open">CC BY-SA 4.0</span> |
-| Russian Synodal (1876) | Textus Receptus tradition | Masoretic, with Septuagint and Slavonic additions in brackets | <span class="lic pd">Public domain</span> |
+| Russian Synodal (1876) | Textus Receptus tradition | Masoretic. The 1876 edition printed Septuagint and Slavonic additions in brackets; Heritage's copy is the later text without them | <span class="lic pd">Public domain</span> |
 | Kulish, Nechui-Levytsky, Puluj (1903) | Greek, with Textus Receptus readings | Hebrew, partly following other translations <span class="unconf">not confirmed</span> | <span class="lic pd">Public domain</span> |
 | Ohiienko (1962) | Reportedly Nestle, keeping some traditional readings <span class="unconf">not confirmed</span> | Masoretic (Kittel's Biblia Hebraica) <span class="unconf">not confirmed</span> | <span class="lic open">CC BY-SA 3.0</span> for pre-1991 editions only, by Ukrainian Bible Society permission (2013); later disputed on Wikisource |
 
